@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T13:43:14.000795+00:00",
+ "generated_at": "2026-12-25T13:33:47.426420+00:00",
  "origins": [
   "VIE",
   "BTS"
  ],
- "deal_count": 143,
+ "deal_count": 151,
  "deals": [
   {
    "dest": "TIA",
@@ -15,12 +15,12 @@
    "return": "2027-01-18",
    "nights": 2,
    "weekend": "14 Jan weekend",
-   "flight": 31,
+   "flight": 29,
    "hotel_night": 30,
    "hotel_total": 60,
-   "total": 91,
+   "total": 89,
    "target": 210,
-   "url": "https://www.aviasales.com/search/BTS1601TIA18011?t=FR18001080001800113700000095BTSTIA18002655001800271500000100TIABTS_1be31f3c9443239dae2c614568932759_2735&search_date=22122026&expected_price_uuid=01a29e29-9525-8030-a8db-26ec8feca3ab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7-PNwzqIE_Q1uUug2CcLXg&expected_price_source=share&expected_price_currency=eur&expected_price=31",
+   "url": "https://www.aviasales.com/search/BTS1601TIA18011?t=FR18001080001800113700000095BTSTIA18002655001800271500000100TIABTS_1be31f3c9443239dae2c614568932759_2577&search_date=25122026&expected_price_uuid=01a2acdc-fe4f-8031-6b03-47f69edb0fc5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7-PNwzqIE_Q1uUug2CcLXg&expected_price_source=share&expected_price_currency=eur&expected_price=29",
    "area": "Durres",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -35,11 +35,11 @@
    "transfers": 0,
    "daily_spend": 30,
    "spend_total": 90,
-   "grand_total": 181,
+   "grand_total": 179,
    "reasons": [
     "below \u20ac210 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac144)"
+    "25%+ below 2-week avg (\u20ac131)"
    ]
   },
   {
@@ -171,6 +171,42 @@
    "grand_total": 218
   },
   {
+   "dest": "VAR",
+   "name": "Varna",
+   "country": "\ud83c\udde7\ud83c\uddec Bulgaria",
+   "origin": "BTS",
+   "depart": "2027-01-07",
+   "return": "2027-01-09",
+   "nights": 2,
+   "weekend": "07 Jan weekend",
+   "flight": 59,
+   "hotel_night": 35,
+   "hotel_total": 70,
+   "total": 129,
+   "target": 200,
+   "url": "https://www.aviasales.com/search/BTS0701VAR09011?t=W617993292001799339400000110BTSVAR17995245001799595000001235VARBGYMXPBTS_af67985caa0158f2effc404b4888a2b8_5167&search_date=24122026&expected_price_uuid=01a2a9a1-5ce3-8030-ac8d-1844eefd3045&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ToAf9BgUR5gF4iYpOfdCag&expected_price_source=share&expected_price_currency=eur&expected_price=59",
+   "area": "Varna",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Varna&checkin=2027-01-07&checkout=2027-01-09&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Varna&checkin=2027-01-07&checkout=2027-01-09&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Varna/homes?checkin=2027-01-07&checkout=2027-01-09&adults=1",
+   "flight_hours": 1.8,
+   "sea_temp": 26,
+   "dep_time": "13:40",
+   "arr_time": "15:30",
+   "ret_dep_time": "19:55",
+   "timing_flags": [],
+   "airline": "W6",
+   "transfers": 0,
+   "daily_spend": 30,
+   "spend_total": 90,
+   "grand_total": 219,
+   "reasons": [
+    "below \u20ac200 target",
+    "under \u20ac250 global cap",
+    "25%+ below 2-week avg (\u20ac266)"
+   ]
+  },
+  {
    "dest": "TIA",
    "name": "Tirana / Albanian Riviera",
    "country": "\ud83c\udde6\ud83c\uddf1 Albania",
@@ -184,7 +220,7 @@
    "hotel_total": 90,
    "total": 133,
    "target": 210,
-   "url": "https://www.aviasales.com/search/BTS2101TIA24011?t=FR18005199001800525900000100BTSTIA18008058001800811800000100TIABTS_acb7c7fa6978af8a8211a0f4d579184a_3802&search_date=21122026&expected_price_uuid=01a297d9-33b8-8031-6445-7fe888d7e61d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pzg_REwMNjbkTbH-P_io2A&expected_price_source=share&expected_price_currency=eur&expected_price=43",
+   "url": "https://www.aviasales.com/search/BTS2101TIA24011?t=FR18005199001800525900000100BTSTIA18008058001800811800000100TIABTS_acb7c7fa6978af8a8211a0f4d579184a_3767&search_date=24122026&expected_price_uuid=01a2a995-d6c9-8031-2682-e47d82e03fec&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pzg_REwMNjbkTbH-P_io2A&expected_price_source=share&expected_price_currency=eur&expected_price=43",
    "area": "Durres",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-21&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-21&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -280,12 +316,12 @@
    "return": "2027-01-24",
    "nights": 2,
    "weekend": "21 Jan weekend",
-   "flight": 53,
+   "flight": 54,
    "hotel_night": 50,
    "hotel_total": 100,
-   "total": 153,
+   "total": 154,
    "target": 250,
-   "url": "https://www.aviasales.com/search/BTS2201PMO24011?t=W618006462001800653400000120BTSPMO18008262001800833700000125PMOBTS_757866b74f7f97b0804b5e8ffdae4a5d_4693&search_date=24122026&expected_price_uuid=01a2a737-fc7c-8030-eebe-180e944d5ac9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DQ4ja1dbaDiboRm1ZmyO6g&expected_price_source=share&expected_price_currency=eur&expected_price=53",
+   "url": "https://www.aviasales.com/search/BTS2201PMO24011?t=W618006462001800653400000120BTSPMO18008262001800833700000125PMOBTS_757866b74f7f97b0804b5e8ffdae4a5d_4743&search_date=25122026&expected_price_uuid=01a2ac61-4e16-8030-e269-0bb6c307eab2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DQ4ja1dbaDiboRm1ZmyO6g&expected_price_source=share&expected_price_currency=eur&expected_price=54",
    "area": "Palermo",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palermo&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Palermo&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -300,7 +336,7 @@
    "transfers": 0,
    "daily_spend": 45,
    "spend_total": 135,
-   "grand_total": 288
+   "grand_total": 289
   },
   {
    "dest": "ATH",
@@ -337,7 +373,7 @@
    "reasons": [
     "below \u20ac240 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac266)"
+    "25%+ below 2-week avg (\u20ac258)"
    ]
   },
   {
@@ -403,6 +439,78 @@
    "grand_total": 307
   },
   {
+   "dest": "MLA",
+   "name": "Malta",
+   "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
+   "origin": "BTS",
+   "depart": "2027-01-08",
+   "return": "2027-01-10",
+   "nights": 2,
+   "weekend": "07 Jan weekend",
+   "flight": 63,
+   "hotel_night": 55,
+   "hotel_total": 110,
+   "total": 173,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/BTS0801MLA10011?t=FR17994171001799425500000140BTSMLA17995683001799576400000135MLABTS_fe1b7ffa91619a3043b7c24127110f73_5533&search_date=25122026&expected_price_uuid=01a2aabc-bf8a-8030-62f0-94917f510a75&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=35AbsREUYqpPcd2N4CMcug&expected_price_source=share&expected_price_currency=eur&expected_price=63",
+   "area": "Malta",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-08&checkout=2027-01-10&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "14:05",
+   "arr_time": "16:25",
+   "ret_dep_time": "08:05",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 48,
+   "spend_total": 144,
+   "grand_total": 317,
+   "reasons": [
+    "below \u20ac260 target",
+    "under \u20ac250 global cap"
+   ]
+  },
+  {
+   "dest": "AGP",
+   "name": "Malaga / Costa del Sol",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "BTS",
+   "depart": "2027-01-15",
+   "return": "2027-01-17",
+   "nights": 2,
+   "weekend": "14 Jan weekend",
+   "flight": 75,
+   "hotel_night": 50,
+   "hotel_total": 100,
+   "total": 175,
+   "target": 250,
+   "url": "https://www.aviasales.com/search/BTS1501AGP17011?t=W618000027001800042300000660BTSNAPAGP18002166001800228900000205AGPBTS_02e015ffd7a0d2ab7a11b64af8a070b3_6629&search_date=25122026&expected_price_uuid=01a2ac07-4bfe-8031-2df3-61d39e4efac7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oKMs3MjC8-ycHNDfL7KA6w&expected_price_source=share&expected_price_currency=eur&expected_price=75",
+   "area": "Malaga",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
+   "flight_hours": 3.0,
+   "sea_temp": 22,
+   "dep_time": "08:45",
+   "arr_time": "13:20",
+   "ret_dep_time": "20:10",
+   "timing_flags": [],
+   "airline": "FR",
+   "transfers": 1,
+   "daily_spend": 45,
+   "spend_total": 135,
+   "grand_total": 310,
+   "reasons": [
+    "below \u20ac250 target",
+    "under \u20ac250 global cap"
+   ]
+  },
+  {
    "dest": "ALC",
    "name": "Alicante / Costa Blanca",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -444,35 +552,64 @@
    "name": "Malaga / Costa del Sol",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
    "origin": "BTS",
-   "depart": "2027-01-15",
-   "return": "2027-01-17",
+   "depart": "2027-01-22",
+   "return": "2027-01-24",
    "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 82,
+   "weekend": "21 Jan weekend",
+   "flight": 80,
    "hotel_night": 50,
    "hotel_total": 100,
-   "total": 182,
+   "total": 180,
    "target": 250,
-   "url": "https://www.aviasales.com/search/BTS1501AGP17011?t=W618000027001800042300000660BTSNAPAGP18002166001800228900000205AGPBTS_02e015ffd7a0d2ab7a11b64af8a070b3_7257&search_date=22122026&expected_price_uuid=01a29ea3-ae98-8030-eda1-05268879d4ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oKMs3MjC8-ycHNDfL7KA6w&expected_price_source=share&expected_price_currency=eur&expected_price=82",
+   "url": "https://www.aviasales.com/search/BTS2201AGP24011?t=W618006519001800699300000790BTSSTNLGWAGP18008214001800833700000205AGPBTS_d68d20e845972a8357b0a201ac2de455_6988&search_date=25122026&expected_price_uuid=01a2ac58-8329-8030-a8ea-ee2eb56f74cc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Ga2Dfsfeo2Zqp5I4MIthg&expected_price_source=share&expected_price_currency=eur&expected_price=80",
    "area": "Malaga",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
    "flight_hours": 3.0,
    "sea_temp": 22,
-   "dep_time": "08:45",
-   "arr_time": "13:20",
+   "dep_time": "21:05",
+   "arr_time": "02:20",
    "ret_dep_time": "20:10",
-   "timing_flags": [],
+   "timing_flags": [
+    "late_arrival"
+   ],
    "airline": "FR",
    "transfers": 1,
    "daily_spend": 45,
    "spend_total": 135,
-   "grand_total": 317,
-   "reasons": [
-    "below \u20ac250 target",
-    "under \u20ac250 global cap"
-   ]
+   "grand_total": 315
+  },
+  {
+   "dest": "TIA",
+   "name": "Tirana / Albanian Riviera",
+   "country": "\ud83c\udde6\ud83c\uddf1 Albania",
+   "origin": "BTS",
+   "depart": "2027-01-07",
+   "return": "2027-01-12",
+   "nights": 5,
+   "weekend": "07 Jan weekend",
+   "flight": 32,
+   "hotel_night": 30,
+   "hotel_total": 150,
+   "total": 182,
+   "target": 210,
+   "url": "https://www.aviasales.com/search/BTS0701TIA12011?t=W617993103001799316300000100BTSTIA17997702001799776500000105TIABTS_43b831ccb1ead0513c97d4178d7aa17b_2844&search_date=25122026&expected_price_uuid=01a2ac4b-bec0-8031-2a86-6e79ce02db56&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ebiPJmOui8aqLO318nFo-g&expected_price_source=share&expected_price_currency=eur&expected_price=32",
+   "area": "Durres",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-07&checkout=2027-01-12&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-07&checkout=2027-01-12&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Durres/homes?checkin=2027-01-07&checkout=2027-01-12&adults=1",
+   "flight_hours": 1.7,
+   "sea_temp": 26,
+   "dep_time": "08:25",
+   "arr_time": "10:05",
+   "ret_dep_time": "16:10",
+   "timing_flags": [],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 30,
+   "spend_total": 180,
+   "grand_total": 362
   },
   {
    "dest": "ALC",
@@ -508,39 +645,6 @@
    "grand_total": 319
   },
   {
-   "dest": "AGP",
-   "name": "Malaga / Costa del Sol",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "BTS",
-   "depart": "2027-01-22",
-   "return": "2027-01-24",
-   "nights": 2,
-   "weekend": "21 Jan weekend",
-   "flight": 85,
-   "hotel_night": 50,
-   "hotel_total": 100,
-   "total": 185,
-   "target": 250,
-   "url": "https://www.aviasales.com/search/BTS2201AGP24011?t=W618006519001800699300000790BTSSTNLGWAGP18008214001800833700000205AGPBTS_d68d20e845972a8357b0a201ac2de455_7463&search_date=24122026&expected_price_uuid=01a2a7a4-d7d8-8030-2407-0440198155ef&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Ga2Dfsfeo2Zqp5I4MIthg&expected_price_source=share&expected_price_currency=eur&expected_price=85",
-   "area": "Malaga",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
-   "flight_hours": 3.0,
-   "sea_temp": 22,
-   "dep_time": "21:05",
-   "arr_time": "02:20",
-   "ret_dep_time": "20:10",
-   "timing_flags": [
-    "late_arrival"
-   ],
-   "airline": "FR",
-   "transfers": 1,
-   "daily_spend": 45,
-   "spend_total": 135,
-   "grand_total": 320
-  },
-  {
    "dest": "MLA",
    "name": "Malta",
    "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
@@ -571,11 +675,7 @@
    "transfers": 1,
    "daily_spend": 48,
    "spend_total": 144,
-   "grand_total": 331,
-   "reasons": [
-    "below \u20ac260 target",
-    "under \u20ac250 global cap"
-   ]
+   "grand_total": 331
   },
   {
    "dest": "BCN",
@@ -647,7 +747,7 @@
    "reasons": [
     "below \u20ac240 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac273)"
+    "25%+ below 2-week avg (\u20ac263)"
    ]
   },
   {
@@ -680,37 +780,6 @@
    "daily_spend": 45,
    "spend_total": 135,
    "grand_total": 328
-  },
-  {
-   "dest": "BCN",
-   "name": "Barcelona",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "BTS",
-   "depart": "2027-01-08",
-   "return": "2027-01-10",
-   "nights": 2,
-   "weekend": "07 Jan weekend",
-   "flight": 54,
-   "hotel_night": 70,
-   "hotel_total": 140,
-   "total": 194,
-   "target": 280,
-   "url": "https://www.aviasales.com/search/BTS0801BCN10011?t=W617993967001799405700000150BTSBCN17995833001799592600000155BCNBTS_ed7e10ad04a013a00257c71e6c703eb9_4837&search_date=19122026&expected_price_uuid=01a28fc3-11fe-8031-256c-87e53d512469&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=biMevD7fuvU8rvRZG76pbg&expected_price_source=share&expected_price_currency=eur&expected_price=54",
-   "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-08&checkout=2027-01-10&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 25,
-   "dep_time": "08:25",
-   "arr_time": "10:55",
-   "ret_dep_time": "12:15",
-   "timing_flags": [],
-   "airline": "W6",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 165,
-   "grand_total": 359
   },
   {
    "dest": "AGP",
@@ -775,6 +844,37 @@
    "grand_total": 318
   },
   {
+   "dest": "MLA",
+   "name": "Malta",
+   "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
+   "origin": "VIE",
+   "depart": "2027-01-08",
+   "return": "2027-01-10",
+   "nights": 2,
+   "weekend": "07 Jan weekend",
+   "flight": 88,
+   "hotel_night": 55,
+   "hotel_total": 110,
+   "total": 198,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/VIE0801MLA10011?t=FR17994327001799441100000140VIEMLA17996019001799610300000140MLAVIE_ea78929e8af7e7d4b35168d72728fe84_7729&search_date=25122026&expected_price_uuid=01a2aabb-f10e-8031-2efb-73dda80bfee1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JeLFnn2yaWfx4GYjQQexvQ&expected_price_source=share&expected_price_currency=eur&expected_price=88",
+   "area": "Malta",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-08&checkout=2027-01-10&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "18:25",
+   "arr_time": "20:45",
+   "ret_dep_time": "17:25",
+   "timing_flags": [],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 48,
+   "spend_total": 144,
+   "grand_total": 342
+  },
+  {
    "dest": "OPO",
    "name": "Porto / Matosinhos",
    "country": "\ud83c\uddf5\ud83c\uddf9 Portugal",
@@ -809,7 +909,7 @@
    "reasons": [
     "below \u20ac270 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac374)"
+    "25%+ below 2-week avg (\u20ac357)"
    ]
   },
   {
@@ -908,6 +1008,37 @@
    "grand_total": 382
   },
   {
+   "dest": "AGP",
+   "name": "Malaga / Costa del Sol",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "VIE",
+   "depart": "2027-01-22",
+   "return": "2027-01-24",
+   "nights": 2,
+   "weekend": "21 Jan weekend",
+   "flight": 106,
+   "hotel_night": 50,
+   "hotel_total": 100,
+   "total": 206,
+   "target": 250,
+   "url": "https://www.aviasales.com/search/VIE2201AGP24011?t=FR18006003001800654300000900VIEFCOAGP18008142001800825900000195AGPVIE_e202f0be5d131c54b13bf586739a2089_9349&search_date=25122026&expected_price_uuid=01a2ac65-ba2a-8030-62ae-97f5d07b3112&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=khRtRdKGb4Bbr1k8jFp-vA&expected_price_source=share&expected_price_currency=eur&expected_price=106",
+   "area": "Malaga",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
+   "flight_hours": 3.0,
+   "sea_temp": 22,
+   "dep_time": "06:45",
+   "arr_time": "11:15",
+   "ret_dep_time": "18:10",
+   "timing_flags": [],
+   "airline": "LW",
+   "transfers": 1,
+   "daily_spend": 45,
+   "spend_total": 135,
+   "grand_total": 341
+  },
+  {
    "dest": "MLA",
    "name": "Malta",
    "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
@@ -937,75 +1068,6 @@
    "daily_spend": 48,
    "spend_total": 144,
    "grand_total": 350
-  },
-  {
-   "dest": "AGP",
-   "name": "Malaga / Costa del Sol",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-22",
-   "return": "2027-01-24",
-   "nights": 2,
-   "weekend": "21 Jan weekend",
-   "flight": 107,
-   "hotel_night": 50,
-   "hotel_total": 100,
-   "total": 207,
-   "target": 250,
-   "url": "https://www.aviasales.com/search/VIE2201AGP24011?t=W918006507001800699300000810VIESTNLGWAGP18007737001800864300001510AGPMXPBGYVIE_6eafc311ed743ef07c14046ec947e40d_9473&search_date=24122026&expected_price_uuid=01a2a713-10e6-8031-61e1-ac0dbf8fe704&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OoR0jXH821p-b6D61qeuwQ&expected_price_source=share&expected_price_currency=eur&expected_price=107",
-   "area": "Malaga",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
-   "flight_hours": 3.0,
-   "sea_temp": 22,
-   "dep_time": "20:45",
-   "arr_time": "02:00",
-   "ret_dep_time": "06:55",
-   "timing_flags": [
-    "late_arrival",
-    "early_return"
-   ],
-   "airline": "FR",
-   "transfers": 1,
-   "daily_spend": 45,
-   "spend_total": 135,
-   "grand_total": 342
-  },
-  {
-   "dest": "PMI",
-   "name": "Palma de Mallorca",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-15",
-   "return": "2027-01-17",
-   "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 98,
-   "hotel_night": 55,
-   "hotel_total": 110,
-   "total": 208,
-   "target": 260,
-   "url": "https://www.aviasales.com/search/VIE1501PMI17011?t=FR17999955001800054300000980VIETSFPMI18001770001800186000000150PMIVIE_986149ddd89045b85f442f2e3358b2b2_8752&search_date=17122026&expected_price_uuid=01a28616-3e18-8031-2384-bff7e8672240&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QSf_GwSW72CM6rxc_hBBzQ&expected_price_source=share&expected_price_currency=eur&expected_price=98",
-   "area": "Palma de Mallorca",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 26,
-   "dep_time": "06:45",
-   "arr_time": "09:55",
-   "ret_dep_time": "09:10",
-   "timing_flags": [],
-   "airline": "FR",
-   "transfers": 1,
-   "daily_spend": 55,
-   "spend_total": 165,
-   "grand_total": 373,
-   "reasons": [
-    "below \u20ac260 target",
-    "under \u20ac250 global cap"
-   ]
   },
   {
    "dest": "BCN",
@@ -1102,7 +1164,7 @@
    "reasons": [
     "below \u20ac290 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac402)"
+    "25%+ below 2-week avg (\u20ac373)"
    ]
   },
   {
@@ -1203,37 +1265,6 @@
    "grand_total": 354
   },
   {
-   "dest": "PMI",
-   "name": "Palma de Mallorca",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-22",
-   "return": "2027-01-24",
-   "nights": 2,
-   "weekend": "21 Jan weekend",
-   "flight": 110,
-   "hotel_night": 55,
-   "hotel_total": 110,
-   "total": 220,
-   "target": 260,
-   "url": "https://www.aviasales.com/search/VIE2201PMI24011?t=FR18006003001800659100000980VIETSFPMI18007818001800790800000150PMIVIE_4aec64ee37d49f22e81ae50224f3e2ea_9858&search_date=17122026&expected_price_uuid=01a28616-b2e0-8030-ee9f-3ce332e1d5ab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QSf_GwSW72CM6rxc_hBBzQ&expected_price_source=share&expected_price_currency=eur&expected_price=110",
-   "area": "Palma de Mallorca",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 26,
-   "dep_time": "06:45",
-   "arr_time": "09:55",
-   "ret_dep_time": "09:10",
-   "timing_flags": [],
-   "airline": "FR",
-   "transfers": 1,
-   "daily_spend": 55,
-   "spend_total": 165,
-   "grand_total": 385
-  },
-  {
    "dest": "AGP",
    "name": "Malaga / Costa del Sol",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -1293,41 +1324,40 @@
    "transfers": 0,
    "daily_spend": 30,
    "spend_total": 90,
-   "grand_total": 311,
-   "reasons": [
-    "under \u20ac250 global cap"
-   ]
+   "grand_total": 311
   },
   {
    "dest": "BCN",
    "name": "Barcelona",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
    "origin": "BTS",
-   "depart": "2027-01-16",
-   "return": "2027-01-18",
+   "depart": "2027-01-08",
+   "return": "2027-01-10",
    "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 85,
+   "weekend": "07 Jan weekend",
+   "flight": 87,
    "hotel_night": 70,
    "hotel_total": 140,
-   "total": 225,
+   "total": 227,
    "target": 280,
-   "url": "https://www.aviasales.com/search/BTS1601BCN18011?t=W618000900001800099000000150BTSBCN18002628001800271500000145BCNBTS_beca997734d74851b340903b94c6aeb9_7545&search_date=21122026&expected_price_uuid=01a297b5-6448-8030-60c5-f9b81a4d9123&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BWsGD2aeC54OVVYIcmyEeg&expected_price_source=share&expected_price_currency=eur&expected_price=85",
+   "url": "https://www.aviasales.com/search/BTS0801BCN10011?t=FR17993883001799397300000150BTSBCN17995656001799624100000975BCNPMOBTS_66a3068de7794fcc65a59b76c89af4d1_7683&search_date=24122026&expected_price_uuid=01a2aa0e-4d08-8031-6628-b3c9e290d7dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5YUaACevIOFLlZnteOve3A&expected_price_source=share&expected_price_currency=eur&expected_price=87",
    "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-16&checkout=2027-01-18&adults=1",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-08&checkout=2027-01-10&adults=1",
    "flight_hours": 2.2,
    "sea_temp": 25,
-   "dep_time": "09:00",
-   "arr_time": "11:30",
-   "ret_dep_time": "09:00",
-   "timing_flags": [],
-   "airline": "W6",
+   "dep_time": "06:05",
+   "arr_time": "08:35",
+   "ret_dep_time": "07:20",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "FR",
    "transfers": 0,
    "daily_spend": 55,
    "spend_total": 165,
-   "grand_total": 390
+   "grand_total": 392
   },
   {
    "dest": "MLA",
@@ -1361,6 +1391,37 @@
    "daily_spend": 48,
    "spend_total": 144,
    "grand_total": 377
+  },
+  {
+   "dest": "BCN",
+   "name": "Barcelona",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "VIE",
+   "depart": "2027-01-15",
+   "return": "2027-01-17",
+   "nights": 2,
+   "weekend": "14 Jan weekend",
+   "flight": 94,
+   "hotel_night": 70,
+   "hotel_total": 140,
+   "total": 234,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/VIE1501BCN17011?t=VY17999955001800033000000625VIETSFVCEBCN18001830001800191700000145BCNVIE_4e22ff1a7b12bf8cccca4fe6a6f582d2_8386&search_date=21122026&expected_price_uuid=01a29837-e577-8040-2c91-8752ce328d4f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k1WezOWO6wgbyelU14Q_Cg&expected_price_source=share&expected_price_currency=eur&expected_price=94",
+   "area": "Barcelona",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 25,
+   "dep_time": "06:45",
+   "arr_time": "09:55",
+   "ret_dep_time": "10:50",
+   "timing_flags": [],
+   "airline": "FR",
+   "transfers": 1,
+   "daily_spend": 55,
+   "spend_total": 165,
+   "grand_total": 399
   },
   {
    "dest": "VCE",
@@ -1459,6 +1520,75 @@
    "grand_total": 372
   },
   {
+   "dest": "BCN",
+   "name": "Barcelona",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "BTS",
+   "depart": "2027-01-16",
+   "return": "2027-01-18",
+   "nights": 2,
+   "weekend": "14 Jan weekend",
+   "flight": 99,
+   "hotel_night": 70,
+   "hotel_total": 140,
+   "total": 239,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/BTS1601BCN18011?t=W618000900001800099000000150BTSBCN18002628001800271500000145BCNBTS_beca997734d74851b340903b94c6aeb9_8680&search_date=24122026&expected_price_uuid=01a2a967-cf08-8040-6a74-201438d93c69&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BWsGD2aeC54OVVYIcmyEeg&expected_price_source=share&expected_price_currency=eur&expected_price=99",
+   "area": "Barcelona",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-16&checkout=2027-01-18&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 25,
+   "dep_time": "09:00",
+   "arr_time": "11:30",
+   "ret_dep_time": "09:00",
+   "timing_flags": [],
+   "airline": "W6",
+   "transfers": 0,
+   "daily_spend": 55,
+   "spend_total": 165,
+   "grand_total": 404
+  },
+  {
+   "dest": "BRI",
+   "name": "Bari / Puglia",
+   "country": "\ud83c\uddee\ud83c\uddf9 Italy",
+   "origin": "VIE",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "nights": 3,
+   "weekend": "21 Jan weekend",
+   "flight": 90,
+   "hotel_night": 50,
+   "hotel_total": 150,
+   "total": 240,
+   "target": 240,
+   "url": "https://www.aviasales.com/search/VIE2101BRI24011?t=FR18005406001800546300000095VIEBRI18007710001800802200000520BRIMXPLINVIE_a8da82259e4f53eaf007644167d204f2_7954&search_date=24122026&expected_price_uuid=01a2a72f-70c2-8030-6601-701ea4670782&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zcGncJCrN5Sp9A1MgvtHOg&expected_price_source=share&expected_price_currency=eur&expected_price=90",
+   "area": "Bari",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Bari&checkin=2027-01-21&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Bari&checkin=2027-01-21&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Bari/homes?checkin=2027-01-21&checkout=2027-01-24&adults=1",
+   "flight_hours": 1.5,
+   "sea_temp": 26,
+   "dep_time": "14:10",
+   "arr_time": "15:45",
+   "ret_dep_time": "06:10",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 45,
+   "spend_total": 180,
+   "grand_total": 420,
+   "reasons": [
+    "below \u20ac240 target",
+    "under \u20ac250 global cap",
+    "25%+ below 2-week avg (\u20ac383)"
+   ]
+  },
+  {
    "dest": "VAR",
    "name": "Varna",
    "country": "\ud83c\udde7\ud83c\uddec Bulgaria",
@@ -1553,38 +1683,11 @@
    "transfers": 1,
    "daily_spend": 55,
    "spend_total": 165,
-   "grand_total": 409
-  },
-  {
-   "dest": "BCN",
-   "name": "Barcelona",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-15",
-   "return": "2027-01-17",
-   "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 113,
-   "hotel_night": 70,
-   "hotel_total": 140,
-   "total": 253,
-   "target": 280,
-   "url": "https://www.aviasales.com/search/VIE1501BCN17011?t=VY18000213001800030000000145VIEBCN18001830001800191700000145BCNVIE_b27cb100756220943dcfebb112cd60ee_10108&search_date=17122026&expected_price_uuid=01a28617-2d09-8030-2e18-dc04af5bce79&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eCN7iM3uxGnkUoewoqKWaQ&expected_price_source=share&expected_price_currency=eur&expected_price=113",
-   "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 25,
-   "dep_time": "13:55",
-   "arr_time": "16:20",
-   "ret_dep_time": "10:50",
-   "timing_flags": [],
-   "airline": "VY",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 165,
-   "grand_total": 418
+   "grand_total": 409,
+   "reasons": [
+    "below \u20ac260 target",
+    "under \u20ac250 global cap"
+   ]
   },
   {
    "dest": "VAR",
@@ -1711,37 +1814,6 @@
    "grand_total": 566
   },
   {
-   "dest": "BCN",
-   "name": "Barcelona",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "BTS",
-   "depart": "2027-01-22",
-   "return": "2027-01-25",
-   "nights": 3,
-   "weekend": "21 Jan weekend",
-   "flight": 57,
-   "hotel_night": 70,
-   "hotel_total": 210,
-   "total": 267,
-   "target": 280,
-   "url": "https://www.aviasales.com/search/BTS2201BCN25011?t=W618006063001800615300000150BTSBCN18008784001800887700000155BCNBTS_4a26da582adfca16b87111549dc75c9b_5051&search_date=22122026&expected_price_uuid=01a29d85-10a6-8031-6860-774191baddaf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WwOiRr6qHM5Ati5fi43OpQ&expected_price_source=share&expected_price_currency=eur&expected_price=57",
-   "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-25&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-25&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-22&checkout=2027-01-25&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 25,
-   "dep_time": "08:25",
-   "arr_time": "10:55",
-   "ret_dep_time": "12:00",
-   "timing_flags": [],
-   "airline": "W6",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 220,
-   "grand_total": 487
-  },
-  {
    "dest": "VLC",
    "name": "Valencia",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -1806,6 +1878,70 @@
    "daily_spend": 55,
    "spend_total": 165,
    "grand_total": 433
+  },
+  {
+   "dest": "BCN",
+   "name": "Barcelona",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "BTS",
+   "depart": "2027-01-22",
+   "return": "2027-01-25",
+   "nights": 3,
+   "weekend": "21 Jan weekend",
+   "flight": 58,
+   "hotel_night": 70,
+   "hotel_total": 210,
+   "total": 268,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/BTS2201BCN25011?t=W618006063001800615300000150BTSBCN18008784001800887700000155BCNBTS_4a26da582adfca16b87111549dc75c9b_5107&search_date=25122026&expected_price_uuid=01a2ad1b-17be-8031-69d0-08def49ca6ee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WwOiRr6qHM5Ati5fi43OpQ&expected_price_source=share&expected_price_currency=eur&expected_price=58",
+   "area": "Barcelona",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-25&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-25&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-22&checkout=2027-01-25&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 25,
+   "dep_time": "08:25",
+   "arr_time": "10:55",
+   "ret_dep_time": "12:00",
+   "timing_flags": [],
+   "airline": "W6",
+   "transfers": 0,
+   "daily_spend": 55,
+   "spend_total": 220,
+   "grand_total": 488
+  },
+  {
+   "dest": "BCN",
+   "name": "Barcelona",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "VIE",
+   "depart": "2027-01-22",
+   "return": "2027-01-24",
+   "nights": 2,
+   "weekend": "21 Jan weekend",
+   "flight": 129,
+   "hotel_night": 70,
+   "hotel_total": 140,
+   "total": 269,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/VIE2201BCN24011?t=FR18006003001800652200000865VIEFCOBCN18007752001800822000000780BCNPMOBLQVIE_8f8bdcceb79cdb40f924f207ad1ea85c_11441&search_date=24122026&expected_price_uuid=01a2a713-5bfa-8030-e825-88b1af8c7419&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kAKXh51EihD6BGTq1WyQBw&expected_price_source=share&expected_price_currency=eur&expected_price=129",
+   "area": "Barcelona",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 25,
+   "dep_time": "06:45",
+   "arr_time": "10:20",
+   "ret_dep_time": "07:20",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "LW",
+   "transfers": 1,
+   "daily_spend": 55,
+   "spend_total": 165,
+   "grand_total": 434
   },
   {
    "dest": "BCN",
@@ -1909,27 +2045,27 @@
    "return": "2027-01-17",
    "nights": 3,
    "weekend": "14 Jan weekend",
-   "flight": 68,
+   "flight": 65,
    "hotel_night": 70,
    "hotel_total": 210,
-   "total": 278,
+   "total": 275,
    "target": 280,
-   "url": "https://www.aviasales.com/search/BTS1401BCN17011?t=FR17999511001799960100000150BTSBCN18001770001800185700000145BCNBTS_cd22e4840097fbc81c13628a6e72c11d_5946&search_date=23122026&expected_price_uuid=01a2a291-6ad3-8030-a9d6-4a4bde4cd88d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oeCma30znkYLfnDLTltRsA&expected_price_source=share&expected_price_currency=eur&expected_price=68",
+   "url": "https://www.aviasales.com/search/BTS1401BCN17011?t=W617999172001799926200000150BTSBCN18001770001800185700000145BCNBTS_e94b3d834911471bd6e70a5092b008b1_5688&search_date=24122026&expected_price_uuid=01a2a969-49e0-8031-6c81-1857b96612e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hpOfw-THiU21_xgg-xe3nQ&expected_price_source=share&expected_price_currency=eur&expected_price=65",
    "area": "Barcelona",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-14&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-14&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
    "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-14&checkout=2027-01-17&adults=1",
    "flight_hours": 2.2,
    "sea_temp": 25,
-   "dep_time": "18:25",
-   "arr_time": "20:55",
+   "dep_time": "09:00",
+   "arr_time": "11:30",
    "ret_dep_time": "09:10",
    "timing_flags": [],
-   "airline": "FR",
+   "airline": "W6",
    "transfers": 0,
    "daily_spend": 55,
    "spend_total": 220,
-   "grand_total": 498
+   "grand_total": 495
   },
   {
    "dest": "BCN",
@@ -1945,20 +2081,18 @@
    "hotel_total": 210,
    "total": 280,
    "target": 280,
-   "url": "https://www.aviasales.com/search/BTS1501BCN18011?t=W618000015001800010500000150BTSBCN18002550001800285900000515BCNPMOBTS_554f6d32f443985060901240c71a4b86_6195&search_date=22122026&expected_price_uuid=01a29d74-a6bc-8030-2ed7-f455a64d8180&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DRZM9HlUz-URHn7v6BGLVA&expected_price_source=share&expected_price_currency=eur&expected_price=70",
+   "url": "https://www.aviasales.com/search/BTS1501BCN18011?t=FR17999931001800002100000150BTSBCN18002628001800271500000145BCNBTS_a4f17bc9c8973e1f507639a4df3a11eb_6147&search_date=25122026&expected_price_uuid=01a2ad13-823a-8030-e974-b78e04e63092&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_gEmkel6s8hiPJIUmMXNWw&expected_price_source=share&expected_price_currency=eur&expected_price=70",
    "area": "Barcelona",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-15&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-15&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
    "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-15&checkout=2027-01-18&adults=1",
    "flight_hours": 2.2,
    "sea_temp": 25,
-   "dep_time": "08:25",
-   "arr_time": "10:55",
-   "ret_dep_time": "06:50",
-   "timing_flags": [
-    "early_return"
-   ],
-   "airline": "W6",
+   "dep_time": "06:05",
+   "arr_time": "08:35",
+   "ret_dep_time": "09:00",
+   "timing_flags": [],
+   "airline": "FR",
    "transfers": 0,
    "daily_spend": 55,
    "spend_total": 220,
@@ -2027,37 +2161,6 @@
    "daily_spend": 45,
    "spend_total": 135,
    "grand_total": 418
-  },
-  {
-   "dest": "BCN",
-   "name": "Barcelona",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-22",
-   "return": "2027-01-24",
-   "nights": 2,
-   "weekend": "21 Jan weekend",
-   "flight": 145,
-   "hotel_night": 70,
-   "hotel_total": 140,
-   "total": 285,
-   "target": 280,
-   "url": "https://www.aviasales.com/search/VIE2201BCN24011?t=JU18006378001800646500000145VIEBCN18008229001800868500000760BCNBEGVIE_c66d2e5637c610b3f2e68801bec45f01_12998&search_date=17122026&expected_price_uuid=01a28617-0767-8030-6a90-638e60b7161c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9ZgAY9b7NEfvxm0Tp3tkhA&expected_price_source=share&expected_price_currency=eur&expected_price=145",
-   "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-22&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-22&checkout=2027-01-24&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 25,
-   "dep_time": "17:10",
-   "arr_time": "19:35",
-   "ret_dep_time": "20:35",
-   "timing_flags": [],
-   "airline": "FR",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 165,
-   "grand_total": 450
   },
   {
    "dest": "PMO",
@@ -2155,39 +2258,6 @@
    "grand_total": 427
   },
   {
-   "dest": "PMI",
-   "name": "Palma de Mallorca",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-01",
-   "return": "2027-01-03",
-   "nights": 2,
-   "weekend": "31 Dec weekend",
-   "flight": 183,
-   "hotel_night": 55,
-   "hotel_total": 110,
-   "total": 293,
-   "target": 260,
-   "url": "https://www.aviasales.com/search/VIE0101PMI03011?t=FR17987829001798791900000150VIEPMI17989773001798997400000335PMIBCNVIE_4b5b708e8ff18ab6fbd84c99c3062214_16204&search_date=22122026&expected_price_uuid=01a29d3a-469d-8030-a57c-12403ca0f064&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y4Dr6dsLciFzyNuDhu3GOQ&expected_price_source=share&expected_price_currency=eur&expected_price=183",
-   "area": "Palma de Mallorca",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-03&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-03&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-01&checkout=2027-01-03&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 26,
-   "dep_time": "05:55",
-   "arr_time": "08:25",
-   "ret_dep_time": "11:55",
-   "timing_flags": [
-    "red_eye"
-   ],
-   "airline": "FR",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 165,
-   "grand_total": 458
-  },
-  {
    "dest": "BRI",
    "name": "Bari / Puglia",
    "country": "\ud83c\uddee\ud83c\uddf9 Italy",
@@ -2250,37 +2320,71 @@
    "grand_total": 476
   },
   {
-   "dest": "ATH",
-   "name": "Athens / Riviera",
-   "country": "\ud83c\uddec\ud83c\uddf7 Greece",
+   "dest": "PMI",
+   "name": "Palma de Mallorca",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
    "origin": "VIE",
-   "depart": "2027-01-15",
-   "return": "2027-01-18",
-   "nights": 3,
-   "weekend": "14 Jan weekend",
-   "flight": 135,
+   "depart": "2027-01-01",
+   "return": "2027-01-03",
+   "nights": 2,
+   "weekend": "31 Dec weekend",
+   "flight": 190,
    "hotel_night": 55,
-   "hotel_total": 165,
+   "hotel_total": 110,
    "total": 300,
-   "target": 240,
-   "url": "https://www.aviasales.com/search/VIE1501ATH18011?t=A318000102001800021600000130VIEATH18002616001800266400000140ATHVIE_7714bf7e53bf471bfa1fd011ad62d980_11983&search_date=18122026&expected_price_uuid=01a28717-50af-8031-2b57-b0cc32624936&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g7k4SESJy4f47nrd0Uhfgw&expected_price_source=share&expected_price_currency=eur&expected_price=135",
-   "area": "Glyfada",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-15&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-15&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Glyfada/homes?checkin=2027-01-15&checkout=2027-01-18&adults=1",
-   "flight_hours": 2.3,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/VIE0101PMI03011?t=FR17987829001798791900000150VIEPMI17989959001799015700000330PMIBCNVIE_cf3698a8ee00f3db40968548fb381816_16690&search_date=24122026&expected_price_uuid=01a2a8ca-0970-8030-ec9a-f1c814418db8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Jfvl5aSgmFhHLYDU_fQ1Iw&expected_price_source=share&expected_price_currency=eur&expected_price=190",
+   "area": "Palma de Mallorca",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-03&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-03&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-01&checkout=2027-01-03&adults=1",
+   "flight_hours": 2.2,
    "sea_temp": 26,
-   "dep_time": "10:50",
-   "arr_time": "13:00",
-   "ret_dep_time": "08:40",
+   "dep_time": "05:55",
+   "arr_time": "08:25",
+   "ret_dep_time": "17:05",
    "timing_flags": [
+    "red_eye"
+   ],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 55,
+   "spend_total": 165,
+   "grand_total": 465
+  },
+  {
+   "dest": "PMO",
+   "name": "Palermo, Sicily",
+   "country": "\ud83c\uddee\ud83c\uddf9 Italy",
+   "origin": "BTS",
+   "depart": "2027-01-16",
+   "return": "2027-01-20",
+   "nights": 4,
+   "weekend": "14 Jan weekend",
+   "flight": 100,
+   "hotel_night": 50,
+   "hotel_total": 200,
+   "total": 300,
+   "target": 250,
+   "url": "https://www.aviasales.com/search/BTS1601PMO20011?t=FR18001299001800146100000270BTSTRNPMO18004317001800459300000460PMOFCOCIABTS_926e68c39e92fba8cf64ec49b88072b0_8783&search_date=24122026&expected_price_uuid=01a2aa79-1f66-8031-26a3-6831975f0681&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OgsVfK1QCuk1X1e2UJ_NAg&expected_price_source=share&expected_price_currency=eur&expected_price=100",
+   "area": "Palermo",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palermo&checkin=2027-01-16&checkout=2027-01-20&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Palermo&checkin=2027-01-16&checkout=2027-01-20&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Palermo/homes?checkin=2027-01-16&checkout=2027-01-20&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "20:05",
+   "arr_time": "23:35",
+   "ret_dep_time": "07:55",
+   "timing_flags": [
+    "late_arrival",
     "early_return"
    ],
-   "airline": "GQ",
-   "transfers": 0,
+   "airline": "AL",
+   "transfers": 1,
    "daily_spend": 45,
-   "spend_total": 180,
-   "grand_total": 480
+   "spend_total": 225,
+   "grand_total": 525
   },
   {
    "dest": "LPA",
@@ -2316,70 +2420,8 @@
    "grand_total": 440,
    "reasons": [
     "below \u20ac320 target",
-    "25%+ below 2-week avg (\u20ac455)"
+    "25%+ below 2-week avg (\u20ac438)"
    ]
-  },
-  {
-   "dest": "NCE",
-   "name": "Nice / French Riviera",
-   "country": "\ud83c\uddeb\ud83c\uddf7 France",
-   "origin": "VIE",
-   "depart": "2027-01-15",
-   "return": "2027-01-17",
-   "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 165,
-   "hotel_night": 70,
-   "hotel_total": 140,
-   "total": 305,
-   "target": 300,
-   "url": "https://www.aviasales.com/search/VIE1501NCE17011?t=OS18000165001800022800000105VIENCE18001983001800204300000100NCEVIE_db414825c0ffe1c2a87bf8c9badef003_14723&search_date=17122026&expected_price_uuid=01a2862e-19aa-8031-6dd3-6e7a229af23d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wqzyj289pv9HdqNnEIQcog&expected_price_source=share&expected_price_currency=eur&expected_price=165",
-   "area": "Nice",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Nice&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Nice&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Nice/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
-   "flight_hours": 1.5,
-   "sea_temp": 25,
-   "dep_time": "12:35",
-   "arr_time": "14:20",
-   "ret_dep_time": "15:05",
-   "timing_flags": [],
-   "airline": "OS",
-   "transfers": 0,
-   "daily_spend": 65,
-   "spend_total": 195,
-   "grand_total": 500
-  },
-  {
-   "dest": "BCN",
-   "name": "Barcelona",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "BTS",
-   "depart": "2027-01-01",
-   "return": "2027-01-04",
-   "nights": 3,
-   "weekend": "31 Dec weekend",
-   "flight": 96,
-   "hotel_night": 70,
-   "hotel_total": 210,
-   "total": 306,
-   "target": 280,
-   "url": "https://www.aviasales.com/search/BTS0101BCN04011?t=FR17987835001798792500000150BTSBCN17990532001799061900000145BCNBTS_b7378706089881e4d9225ae307a3d313_8547&search_date=20122026&expected_price_uuid=01a29313-69ea-8031-6922-0f61f73bbe98&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_gEmkel6s8hiPJIUmMXNWw&expected_price_source=share&expected_price_currency=eur&expected_price=96",
-   "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-01&checkout=2027-01-04&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 25,
-   "dep_time": "06:05",
-   "arr_time": "08:35",
-   "ret_dep_time": "09:00",
-   "timing_flags": [],
-   "airline": "FR",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 220,
-   "grand_total": 526
   },
   {
    "dest": "BCN",
@@ -2415,35 +2457,35 @@
    "grand_total": 528
   },
   {
-   "dest": "LIS",
-   "name": "Lisbon / Cascais",
-   "country": "\ud83c\uddf5\ud83c\uddf9 Portugal",
+   "dest": "PMO",
+   "name": "Palermo, Sicily",
+   "country": "\ud83c\uddee\ud83c\uddf9 Italy",
    "origin": "VIE",
-   "depart": "2027-01-09",
-   "return": "2027-01-11",
-   "nights": 2,
-   "weekend": "07 Jan weekend",
-   "flight": 181,
-   "hotel_night": 65,
-   "hotel_total": 130,
-   "total": 311,
-   "target": 290,
-   "url": "https://www.aviasales.com/search/VIE0901LIS11011?t=FR17994801001799490000000225VIELIS17996877001799703900000210LISVIE_5e32c601b0b3c78a5f97e250f387e8f0_16085&search_date=21122026&expected_price_uuid=01a29930-d510-8031-206c-3fd12a96f67d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4qS7mls0rfVh33VfOmDy2w&expected_price_source=share&expected_price_currency=eur&expected_price=181",
-   "area": "Cascais",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Cascais&checkin=2027-01-09&checkout=2027-01-11&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Cascais&checkin=2027-01-09&checkout=2027-01-11&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Cascais/homes?checkin=2027-01-09&checkout=2027-01-11&adults=1",
-   "flight_hours": 3.5,
-   "sea_temp": 20,
-   "dep_time": "07:35",
-   "arr_time": "11:20",
-   "ret_dep_time": "17:15",
+   "depart": "2027-01-16",
+   "return": "2027-01-20",
+   "nights": 4,
+   "weekend": "14 Jan weekend",
+   "flight": 108,
+   "hotel_night": 50,
+   "hotel_total": 200,
+   "total": 308,
+   "target": 250,
+   "url": "https://www.aviasales.com/search/VIE1601PMO20011?t=FR18001233001800170100000780VIEBLQPMO18004650001800535500001175PMOVCETSFVIE_b820f5b8422ac0d46ce7ed4199b88402_9489&search_date=24122026&expected_price_uuid=01a2aa79-6127-8030-6698-cccc064793a3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HDfteAeE8Sq_9WbJJDH5ag&expected_price_source=share&expected_price_currency=eur&expected_price=108",
+   "area": "Palermo",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palermo&checkin=2027-01-16&checkout=2027-01-20&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Palermo&checkin=2027-01-16&checkout=2027-01-20&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Palermo/homes?checkin=2027-01-16&checkout=2027-01-20&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "18:15",
+   "arr_time": "21:05",
+   "ret_dep_time": "17:10",
    "timing_flags": [],
-   "airline": "FR",
-   "transfers": 0,
+   "airline": "MW",
+   "transfers": 1,
    "daily_spend": 45,
-   "spend_total": 135,
-   "grand_total": 446
+   "spend_total": 225,
+   "grand_total": 533
   },
   {
    "dest": "BCN",
@@ -2541,37 +2583,37 @@
    "grand_total": 545
   },
   {
-   "dest": "ATH",
-   "name": "Athens / Riviera",
-   "country": "\ud83c\uddec\ud83c\uddf7 Greece",
-   "origin": "VIE",
-   "depart": "2027-01-14",
-   "return": "2027-01-17",
+   "dest": "MLA",
+   "name": "Malta",
+   "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
+   "origin": "BTS",
+   "depart": "2027-01-01",
+   "return": "2027-01-04",
    "nights": 3,
-   "weekend": "14 Jan weekend",
-   "flight": 156,
+   "weekend": "31 Dec weekend",
+   "flight": 155,
    "hotel_night": 55,
    "hotel_total": 165,
-   "total": 321,
-   "target": 240,
-   "url": "https://www.aviasales.com/search/VIE1401ATH17011?t=OS17999493001799960700000130VIEATH18001728001800177300000135ATHVIE_5bbf10366b2dba9da222c368f5b76f42_13858&search_date=18122026&expected_price_uuid=01a28716-9dcf-8030-236f-5c8a127f3d47&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rcq-vdxyzG0Zv1u3pndAvg&expected_price_source=share&expected_price_currency=eur&expected_price=156",
-   "area": "Glyfada",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-14&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-14&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Glyfada/homes?checkin=2027-01-14&checkout=2027-01-17&adults=1",
-   "flight_hours": 2.3,
-   "sea_temp": 26,
-   "dep_time": "17:55",
-   "arr_time": "20:05",
-   "ret_dep_time": "08:00",
+   "total": 320,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/BTS0101MLA04011?t=FR17988123001798820700000140BTSMLA17990457001799099700000900MLANAPBTS_6b02754246f5ac06ec82a32aaa95de6a_13613&search_date=25122026&expected_price_uuid=01a2aabb-19c4-8031-69c8-f66fd64d62dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3TC9RVB_d5tJz_WhZNIaoA&expected_price_source=share&expected_price_currency=eur&expected_price=155",
+   "area": "Malta",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-01&checkout=2027-01-04&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "14:05",
+   "arr_time": "16:25",
+   "ret_dep_time": "06:55",
    "timing_flags": [
     "early_return"
    ],
-   "airline": "GQ",
+   "airline": "FR",
    "transfers": 0,
-   "daily_spend": 45,
-   "spend_total": 180,
-   "grand_total": 501
+   "daily_spend": 48,
+   "spend_total": 192,
+   "grand_total": 512
   },
   {
    "dest": "BRI",
@@ -2669,6 +2711,70 @@
    "grand_total": 446
   },
   {
+   "dest": "BCN",
+   "name": "Barcelona",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "BTS",
+   "depart": "2027-01-01",
+   "return": "2027-01-04",
+   "nights": 3,
+   "weekend": "31 Dec weekend",
+   "flight": 119,
+   "hotel_night": 70,
+   "hotel_total": 210,
+   "total": 329,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/BTS0101BCN04011?t=W617987919001798800900000150BTSBCN17990934001799102100000145BCNBTS_2892c0fb31afa0b47a4b551828446b4a_10438&search_date=25122026&expected_price_uuid=01a2ab1a-60bf-8030-a268-2c17a8a71021&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OCpnl5esMJq7oJsqYYbYaQ&expected_price_source=share&expected_price_currency=eur&expected_price=119",
+   "area": "Barcelona",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-01&checkout=2027-01-04&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 25,
+   "dep_time": "08:25",
+   "arr_time": "10:55",
+   "ret_dep_time": "20:10",
+   "timing_flags": [],
+   "airline": "W6",
+   "transfers": 0,
+   "daily_spend": 55,
+   "spend_total": 220,
+   "grand_total": 549
+  },
+  {
+   "dest": "PMI",
+   "name": "Palma de Mallorca",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "VIE",
+   "depart": "2027-01-01",
+   "return": "2027-01-05",
+   "nights": 4,
+   "weekend": "31 Dec weekend",
+   "flight": 112,
+   "hotel_night": 55,
+   "hotel_total": 220,
+   "total": 332,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/VIE0101PMI05011?t=FR17987829001798791900000150VIEPMI17991891001799226000000615PMIBCNVIE_57b09c72d056da37f5409e27806cef21_9839&search_date=24122026&expected_price_uuid=01a2a8cb-3b5a-8030-e090-cbf7cedc5833&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ssWLPQKTw7G9VR0TbwGCAg&expected_price_source=share&expected_price_currency=eur&expected_price=112",
+   "area": "Palma de Mallorca",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-01&checkout=2027-01-05&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 26,
+   "dep_time": "05:55",
+   "arr_time": "08:25",
+   "ret_dep_time": "22:45",
+   "timing_flags": [
+    "red_eye"
+   ],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 55,
+   "spend_total": 275,
+   "grand_total": 607
+  },
+  {
    "dest": "TFS",
    "name": "Tenerife",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -2699,8 +2805,41 @@
    "spend_total": 135,
    "grand_total": 468,
    "reasons": [
-    "25%+ below 2-week avg (\u20ac477)"
+    "25%+ below 2-week avg (\u20ac449)"
    ]
+  },
+  {
+   "dest": "MLA",
+   "name": "Malta",
+   "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
+   "origin": "VIE",
+   "depart": "2027-01-01",
+   "return": "2027-01-04",
+   "nights": 3,
+   "weekend": "31 Dec weekend",
+   "flight": 168,
+   "hotel_night": 55,
+   "hotel_total": 165,
+   "total": 333,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/VIE0101MLA04011?t=KM17988357001798844100000140VIEMLA17990547001799063100000140MLAVIE_b99b9db5d703c5bf17a1ee0cff7831b5_14753&search_date=25122026&expected_price_uuid=01a2aabb-8757-8030-e593-7a8c5b788f66&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=JwYgbo0M21px6E1PNF2n3w&expected_price_source=share&expected_price_currency=eur&expected_price=168",
+   "area": "Malta",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-01&checkout=2027-01-04&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "20:35",
+   "arr_time": "22:55",
+   "ret_dep_time": "09:25",
+   "timing_flags": [
+    "late_arrival"
+   ],
+   "airline": "KM",
+   "transfers": 0,
+   "daily_spend": 48,
+   "spend_total": 192,
+   "grand_total": 525
   },
   {
    "dest": "CTA",
@@ -3122,6 +3261,39 @@
    "name": "Lisbon / Cascais",
    "country": "\ud83c\uddf5\ud83c\uddf9 Portugal",
    "origin": "VIE",
+   "depart": "2027-01-09",
+   "return": "2027-01-11",
+   "nights": 2,
+   "weekend": "07 Jan weekend",
+   "flight": 233,
+   "hotel_night": 65,
+   "hotel_total": 130,
+   "total": 363,
+   "target": 290,
+   "url": "https://www.aviasales.com/search/VIE0901LIS11011?t=KL17994753001799515800000735VIECDGLIS17996436001799707800001010LISAMSVIE_a96e1acc670965a79f2a9a3e51ab8cf8_20480&search_date=24122026&expected_price_uuid=01a2a8de-c5b7-8031-6419-6c3e705119d8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e2Q5vbKEZtnpXA411E3ugw&expected_price_source=share&expected_price_currency=eur&expected_price=233",
+   "area": "Cascais",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Cascais&checkin=2027-01-09&checkout=2027-01-11&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Cascais&checkin=2027-01-09&checkout=2027-01-11&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Cascais/homes?checkin=2027-01-09&checkout=2027-01-11&adults=1",
+   "flight_hours": 3.5,
+   "sea_temp": 20,
+   "dep_time": "06:15",
+   "arr_time": "11:15",
+   "ret_dep_time": "05:00",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "AF",
+   "transfers": 1,
+   "daily_spend": 45,
+   "spend_total": 135,
+   "grand_total": 498
+  },
+  {
+   "dest": "LIS",
+   "name": "Lisbon / Cascais",
+   "country": "\ud83c\uddf5\ud83c\uddf9 Portugal",
+   "origin": "VIE",
    "depart": "2027-01-16",
    "return": "2027-01-19",
    "nights": 3,
@@ -3149,6 +3321,39 @@
    "daily_spend": 45,
    "spend_total": 180,
    "grand_total": 543
+  },
+  {
+   "dest": "MLA",
+   "name": "Malta",
+   "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
+   "origin": "BTS",
+   "depart": "2027-01-01",
+   "return": "2027-01-05",
+   "nights": 4,
+   "weekend": "31 Dec weekend",
+   "flight": 145,
+   "hotel_night": 55,
+   "hotel_total": 220,
+   "total": 365,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/BTS0101MLA05011?t=FR17988123001798820700000140BTSMLA17991294001799190600001020MLAFCOBTS_a51618e155d343df54fe77b586916a84_12735&search_date=24122026&expected_price_uuid=01a2a9af-c68e-8030-e7ce-fe1a34974aa8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R-j2un8Aox3kMmX-F3-TAQ&expected_price_source=share&expected_price_currency=eur&expected_price=145",
+   "area": "Malta",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-01&checkout=2027-01-05&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "14:05",
+   "arr_time": "16:25",
+   "ret_dep_time": "06:10",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "RR",
+   "transfers": 0,
+   "daily_spend": 48,
+   "spend_total": 240,
+   "grand_total": 605
   },
   {
    "dest": "LIS",
@@ -3375,6 +3580,37 @@
    "grand_total": 607
   },
   {
+   "dest": "NAP",
+   "name": "Naples / Sorrento",
+   "country": "\ud83c\uddee\ud83c\uddf9 Italy",
+   "origin": "VIE",
+   "depart": "2027-01-09",
+   "return": "2027-01-14",
+   "nights": 5,
+   "weekend": "07 Jan weekend",
+   "flight": 84,
+   "hotel_night": 60,
+   "hotel_total": 300,
+   "total": 384,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/VIE0901NAP14011?t=FR17995209001799527200000105VIENAP17999361001799951700000260NAPBGYVIE_16d986ab22e5f4ad7ff64d7f59c8396a_7346&search_date=25122026&expected_price_uuid=01a2ac8b-849d-8030-e4b7-fa4b7e45a203&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Rs-HRJt6bAzUciaFSYnDKw&expected_price_source=share&expected_price_currency=eur&expected_price=84",
+   "area": "Sorrento",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Sorrento&checkin=2027-01-09&checkout=2027-01-14&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Sorrento&checkin=2027-01-09&checkout=2027-01-14&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Sorrento/homes?checkin=2027-01-09&checkout=2027-01-14&adults=1",
+   "flight_hours": 1.7,
+   "sea_temp": 26,
+   "dep_time": "18:55",
+   "arr_time": "20:40",
+   "ret_dep_time": "14:15",
+   "timing_flags": [],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 50,
+   "spend_total": 300,
+   "grand_total": 684
+  },
+  {
    "dest": "LIS",
    "name": "Lisbon / Cascais",
    "country": "\ud83c\uddf5\ud83c\uddf9 Portugal",
@@ -3406,35 +3642,66 @@
    "grand_total": 574
   },
   {
-   "dest": "AGA",
-   "name": "Agadir",
-   "country": "\ud83c\uddf2\ud83c\udde6 Morocco",
+   "dest": "SPU",
+   "name": "Split",
+   "country": "\ud83c\udded\ud83c\uddf7 Croatia",
    "origin": "VIE",
-   "depart": "2026-12-31",
-   "return": "2027-01-02",
-   "nights": 2,
+   "depart": "2027-01-01",
+   "return": "2027-01-04",
+   "nights": 3,
    "weekend": "31 Dec weekend",
-   "flight": 268,
-   "hotel_night": 65,
-   "hotel_total": 130,
+   "flight": 233,
+   "hotel_night": 55,
+   "hotel_total": 165,
    "total": 398,
-   "target": 300,
-   "url": "https://www.aviasales.com/search/VIE3112AGA02011?t=FR17986971001798709100000260VIEAGA17989104001798929300000255AGAVIE_ed6dfeae792686b7b24c15b6be2ac5a7_24012&search_date=17122026&expected_price_uuid=01a28525-2c3f-8031-683c-46b218eed3be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tShJ9zGmlTD25EZtk49kMw&expected_price_source=share&expected_price_currency=eur&expected_price=268",
-   "area": "Agadir",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Agadir&checkin=2026-12-31&checkout=2027-01-02&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Agadir&checkin=2026-12-31&checkout=2027-01-02&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Agadir/homes?checkin=2026-12-31&checkout=2027-01-02&adults=1",
-   "flight_hours": 4.3,
-   "sea_temp": 22,
-   "dep_time": "06:05",
-   "arr_time": "10:25",
-   "ret_dep_time": "17:20",
+   "target": 260,
+   "url": "https://www.aviasales.com/search/VIE0101SPU04011?t=JU17987967001798814100000290VIEBEGSPU17990751001799093400000305SPUBEGVIE_a75ac67e0b70467ad91b972fa00987bc_20654&search_date=19122026&expected_price_uuid=01a28bc0-a8be-8030-a699-dad83d46f262&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1cFHQPc6lhCCBnqqRuYvYg&expected_price_source=share&expected_price_currency=eur&expected_price=233",
+   "area": "Split",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Split&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Split&checkin=2027-01-01&checkout=2027-01-04&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Split/homes?checkin=2027-01-01&checkout=2027-01-04&adults=1",
+   "flight_hours": 1.2,
+   "sea_temp": 25,
+   "dep_time": "09:45",
+   "arr_time": "12:25",
+   "ret_dep_time": "15:05",
+   "timing_flags": [],
+   "airline": "JU",
+   "transfers": 1,
+   "daily_spend": 50,
+   "spend_total": 200,
+   "grand_total": 598
+  },
+  {
+   "dest": "MLA",
+   "name": "Malta",
+   "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
+   "origin": "BTS",
+   "depart": "2027-01-01",
+   "return": "2027-01-06",
+   "nights": 5,
+   "weekend": "31 Dec weekend",
+   "flight": 123,
+   "hotel_night": 55,
+   "hotel_total": 275,
+   "total": 398,
+   "target": 260,
+   "url": "https://www.aviasales.com/search/BTS0101MLA06011?t=FR17988123001798820700000140BTSMLA17992446001799277000000540MLAFCOBTS_d2cd78bb8af8ee6fd5302ba02f7a6e45_10803&search_date=24122026&expected_price_uuid=01a2a9b0-e30c-8031-2703-b35296338d07&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QnIrxIHGJ5DB4kL__0Z33A&expected_price_source=share&expected_price_currency=eur&expected_price=123",
+   "area": "Malta",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-06&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-01&checkout=2027-01-06&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-01&checkout=2027-01-06&adults=1",
+   "flight_hours": 2.0,
+   "sea_temp": 27,
+   "dep_time": "14:05",
+   "arr_time": "16:25",
+   "ret_dep_time": "14:10",
    "timing_flags": [],
    "airline": "FR",
    "transfers": 0,
-   "daily_spend": 30,
-   "spend_total": 90,
-   "grand_total": 488
+   "daily_spend": 48,
+   "spend_total": 288,
+   "grand_total": 686
   },
   {
    "dest": "VLC",
@@ -3499,40 +3766,6 @@
    "daily_spend": 55,
    "spend_total": 330,
    "grand_total": 733
-  },
-  {
-   "dest": "PMI",
-   "name": "Palma de Mallorca",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-01",
-   "return": "2027-01-05",
-   "nights": 4,
-   "weekend": "31 Dec weekend",
-   "flight": 184,
-   "hotel_night": 55,
-   "hotel_total": 220,
-   "total": 404,
-   "target": 260,
-   "url": "https://www.aviasales.com/search/VIE0101PMI05011?t=FR17987829001798791900000150VIEPMI17991078001799166600000980PMIBCNVIE_7420c58f46740ee2eb8b43d30aca8712_16437&search_date=17122026&expected_price_uuid=01a285c7-1937-8030-e28c-96adfdf24fa1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4xj7qjiwUK4_CyPL7gnNrw&expected_price_source=share&expected_price_currency=eur&expected_price=184",
-   "area": "Palma de Mallorca",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-01&checkout=2027-01-05&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 26,
-   "dep_time": "05:55",
-   "arr_time": "08:25",
-   "ret_dep_time": "00:10",
-   "timing_flags": [
-    "red_eye",
-    "early_return"
-   ],
-   "airline": "FR",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 275,
-   "grand_total": 679
   },
   {
    "dest": "CTA",
@@ -3669,12 +3902,12 @@
    "return": "2027-01-05",
    "nights": 3,
    "weekend": "31 Dec weekend",
-   "flight": 255,
+   "flight": 254,
    "hotel_night": 55,
    "hotel_total": 165,
-   "total": 420,
+   "total": 419,
    "target": 240,
-   "url": "https://www.aviasales.com/search/VIE0201ATH05011?t=FR17989230001798988700001035VIEBEGATH17991360001799141100000145ATHVIE_101a3bdbd75f1ab1b88a8adc8cc3d428_22542&search_date=24122026&expected_price_uuid=01a2a614-9028-8031-66f7-0c490b049079&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DQpPCnfdz2RfXXP5glCSYA&expected_price_source=share&expected_price_currency=eur&expected_price=255",
+   "url": "https://www.aviasales.com/search/VIE0201ATH05011?t=FR17989230001798988700001035VIEBEGATH17991360001799141100000145ATHVIE_101a3bdbd75f1ab1b88a8adc8cc3d428_22542&search_date=24122026&expected_price_uuid=01a2a614-9028-8031-66f7-0c490b049079&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DQpPCnfdz2RfXXP5glCSYA&expected_price_source=share&expected_price_currency=eur&expected_price=254",
    "area": "Glyfada",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-02&checkout=2027-01-05&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-02&checkout=2027-01-05&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -3692,7 +3925,7 @@
    "transfers": 1,
    "daily_spend": 45,
    "spend_total": 180,
-   "grand_total": 600
+   "grand_total": 599
   },
   {
    "dest": "AGP",
@@ -3852,6 +4085,37 @@
    "grand_total": 572
   },
   {
+   "dest": "ATH",
+   "name": "Athens / Riviera",
+   "country": "\ud83c\uddec\ud83c\uddf7 Greece",
+   "origin": "BTS",
+   "depart": "2026-12-31",
+   "return": "2027-01-02",
+   "nights": 2,
+   "weekend": "31 Dec weekend",
+   "flight": 328,
+   "hotel_night": 55,
+   "hotel_total": 110,
+   "total": 438,
+   "target": 240,
+   "url": "https://www.aviasales.com/search/BTS3112ATH02011?t=W617987418001798807800001040BTSNAPATH17988816001798912800000580ATHLCABTS_d70c606ebd5db71abde175e3aab9eb29_28799&search_date=25122026&expected_price_uuid=01a2ad52-2c8e-8030-a07c-fea38c5d2e82&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UHXF3GVeXMKG9h2eLNRDMA&expected_price_source=share&expected_price_currency=eur&expected_price=328",
+   "area": "Glyfada",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2026-12-31&checkout=2027-01-02&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2026-12-31&checkout=2027-01-02&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Glyfada/homes?checkin=2026-12-31&checkout=2027-01-02&adults=1",
+   "flight_hours": 2.3,
+   "sea_temp": 26,
+   "dep_time": "18:30",
+   "arr_time": "21:55",
+   "ret_dep_time": "09:20",
+   "timing_flags": [],
+   "airline": "W6",
+   "transfers": 1,
+   "daily_spend": 45,
+   "spend_total": 135,
+   "grand_total": 573
+  },
+  {
    "dest": "TFS",
    "name": "Tenerife",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -3978,40 +4242,6 @@
    "grand_total": 729
   },
   {
-   "dest": "AGP",
-   "name": "Malaga / Costa del Sol",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-01",
-   "return": "2027-01-05",
-   "nights": 4,
-   "weekend": "31 Dec weekend",
-   "flight": 255,
-   "hotel_night": 50,
-   "hotel_total": 200,
-   "total": 455,
-   "target": 250,
-   "url": "https://www.aviasales.com/search/VIE0101AGP05011?t=FR17987829001798877700001580VIEPMIAGP17991312001799156700000425AGPBCNVIE_bbf843cbadd4212aea8da1e557227b79_22562&search_date=18122026&expected_price_uuid=01a28924-b186-8031-6cd3-29365503717a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ObemqrZXFS3Apm0jqKw50g&expected_price_source=share&expected_price_currency=eur&expected_price=255",
-   "area": "Malaga",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-01&checkout=2027-01-05&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Malaga/homes?checkin=2027-01-01&checkout=2027-01-05&adults=1",
-   "flight_hours": 3.0,
-   "sea_temp": 22,
-   "dep_time": "05:55",
-   "arr_time": "09:55",
-   "ret_dep_time": "06:40",
-   "timing_flags": [
-    "red_eye",
-    "early_return"
-   ],
-   "airline": "FR",
-   "transfers": 1,
-   "daily_spend": 45,
-   "spend_total": 225,
-   "grand_total": 680
-  },
-  {
    "dest": "BCN",
    "name": "Barcelona",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -4051,12 +4281,12 @@
    "return": "2027-01-05",
    "nights": 3,
    "weekend": "31 Dec weekend",
-   "flight": 300,
+   "flight": 299,
    "hotel_night": 55,
    "hotel_total": 165,
-   "total": 465,
+   "total": 464,
    "target": 240,
-   "url": "https://www.aviasales.com/search/BTS0201ATH05011?t=W617988984001799053800002530BTSTIAATH17991198001799197800001360ATHTLVBTS_214711429b82d6254bcc43c63beab69c_26524&search_date=24122026&expected_price_uuid=01a2a615-b3c6-8030-2aa9-1539aa4695dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Mpyk7ub9B0mUlCPvPKiwbw&expected_price_source=share&expected_price_currency=eur&expected_price=300",
+   "url": "https://www.aviasales.com/search/BTS0201ATH05011?t=W617988984001799053800002530BTSTIAATH17991198001799197800001360ATHTLVBTS_214711429b82d6254bcc43c63beab69c_26524&search_date=24122026&expected_price_uuid=01a2a615-b3c6-8030-2aa9-1539aa4695dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Mpyk7ub9B0mUlCPvPKiwbw&expected_price_source=share&expected_price_currency=eur&expected_price=299",
    "area": "Glyfada",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-02&checkout=2027-01-05&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Glyfada&checkin=2027-01-02&checkout=2027-01-05&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -4073,7 +4303,40 @@
    "transfers": 1,
    "daily_spend": 45,
    "spend_total": 180,
-   "grand_total": 645
+   "grand_total": 644
+  },
+  {
+   "dest": "BCN",
+   "name": "Barcelona",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "VIE",
+   "depart": "2027-01-02",
+   "return": "2027-01-06",
+   "nights": 4,
+   "weekend": "31 Dec weekend",
+   "flight": 185,
+   "hotel_night": 70,
+   "hotel_total": 280,
+   "total": 465,
+   "target": 280,
+   "url": "https://www.aviasales.com/search/VIE0201BCN06011?t=FR17989104001798919100000145VIEBCN17992170001799226000000150BCNVIE_7894c4640eb8ace49ccb3ba50904bb5b_16215&search_date=25122026&expected_price_uuid=01a2ad4c-6bce-8031-69a2-6d6ed62ed771&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=17yTpkYDVaVlnFoVjILBbw&expected_price_source=share&expected_price_currency=eur&expected_price=185",
+   "area": "Barcelona",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-02&checkout=2027-01-06&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-02&checkout=2027-01-06&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-02&checkout=2027-01-06&adults=1",
+   "flight_hours": 2.2,
+   "sea_temp": 25,
+   "dep_time": "17:20",
+   "arr_time": "19:45",
+   "ret_dep_time": "06:30",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 55,
+   "spend_total": 275,
+   "grand_total": 740
   },
   {
    "dest": "MLA",
@@ -4084,12 +4347,12 @@
    "return": "2027-01-07",
    "nights": 5,
    "weekend": "31 Dec weekend",
-   "flight": 208,
+   "flight": 207,
    "hotel_night": 55,
    "hotel_total": 275,
-   "total": 483,
+   "total": 482,
    "target": 260,
-   "url": "https://www.aviasales.com/search/VIE0201MLA07011?t=LS17988711001798911000000665VIEMANMLA17993322001799395500001055MLAKRKVIE_a9919e3494f89a1d4bb848ee5e76b704_18388&search_date=24122026&expected_price_uuid=01a2a559-618d-8031-21af-433e7bfe8571&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=07Dim2zPRO8pG50RbPeEQQ&expected_price_source=share&expected_price_currency=eur&expected_price=208",
+   "url": "https://www.aviasales.com/search/VIE0201MLA07011?t=LS17988711001798911000000665VIEMANMLA17993322001799395500001055MLAKRKVIE_a9919e3494f89a1d4bb848ee5e76b704_18388&search_date=24122026&expected_price_uuid=01a2a559-618d-8031-21af-433e7bfe8571&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=07Dim2zPRO8pG50RbPeEQQ&expected_price_source=share&expected_price_currency=eur&expected_price=207",
    "area": "Malta",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-02&checkout=2027-01-07&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-02&checkout=2027-01-07&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -4104,7 +4367,7 @@
    "transfers": 1,
    "daily_spend": 48,
    "spend_total": 288,
-   "grand_total": 771
+   "grand_total": 770
   },
   {
    "dest": "LPA",
@@ -4136,39 +4399,6 @@
    "daily_spend": 45,
    "spend_total": 180,
    "grand_total": 670
-  },
-  {
-   "dest": "BCN",
-   "name": "Barcelona",
-   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-02",
-   "return": "2027-01-06",
-   "nights": 4,
-   "weekend": "31 Dec weekend",
-   "flight": 214,
-   "hotel_night": 70,
-   "hotel_total": 280,
-   "total": 494,
-   "target": 280,
-   "url": "https://www.aviasales.com/search/VIE0201BCN06011?t=FR17988981001798906800000145VIEBCN17992170001799226000000150BCNVIE_ca7a9268c7f364533eec9973c7d24603_18935&search_date=23122026&expected_price_uuid=01a2a3df-dfa4-8030-6a63-2aa3fe9e14e2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xvjW-uCrB7-eQMhWusr_sA&expected_price_source=share&expected_price_currency=eur&expected_price=214",
-   "area": "Barcelona",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-02&checkout=2027-01-06&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Barcelona&checkin=2027-01-02&checkout=2027-01-06&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Barcelona/homes?checkin=2027-01-02&checkout=2027-01-06&adults=1",
-   "flight_hours": 2.2,
-   "sea_temp": 25,
-   "dep_time": "13:55",
-   "arr_time": "16:20",
-   "ret_dep_time": "06:30",
-   "timing_flags": [
-    "early_return"
-   ],
-   "airline": "VY",
-   "transfers": 0,
-   "daily_spend": 55,
-   "spend_total": 275,
-   "grand_total": 769
   },
   {
    "dest": "LIS",
@@ -4555,6 +4785,39 @@
    "grand_total": 954
   },
   {
+   "dest": "TFS",
+   "name": "Tenerife",
+   "country": "\ud83c\uddea\ud83c\uddf8 Spain",
+   "origin": "VIE",
+   "depart": "2026-12-31",
+   "return": "2027-01-03",
+   "nights": 3,
+   "weekend": "31 Dec weekend",
+   "flight": 438,
+   "hotel_night": 85,
+   "hotel_total": 255,
+   "total": 693,
+   "target": 320,
+   "url": "https://www.aviasales.com/search/VIE3112TFS03011?t=FR17987499001798813200001115VIELGWTFS17989944001799016000000300TFSVIE_cac5ad294f5d75080259f8b98fc7fe98_38491&search_date=25122026&expected_price_uuid=01a2aaba-10ed-8030-210e-cb1082bc2685&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6p0qOA2seXovDbr2N7oorQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=438",
+   "area": "Tenerife",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Tenerife&checkin=2026-12-31&checkout=2027-01-03&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Tenerife&checkin=2026-12-31&checkout=2027-01-03&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Tenerife/homes?checkin=2026-12-31&checkout=2027-01-03&adults=1",
+   "flight_hours": 5.0,
+   "sea_temp": 23,
+   "dep_time": "20:45",
+   "arr_time": "03:35",
+   "ret_dep_time": "16:40",
+   "timing_flags": [
+    "late_arrival"
+   ],
+   "airline": "U2",
+   "transfers": 1,
+   "daily_spend": 45,
+   "spend_total": 180,
+   "grand_total": 873
+  },
+  {
    "dest": "LPA",
    "name": "Gran Canaria",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
@@ -4624,32 +4887,32 @@
    "dest": "PMI",
    "name": "Palma de Mallorca",
    "country": "\ud83c\uddea\ud83c\uddf8 Spain",
-   "origin": "VIE",
-   "depart": "2027-01-15",
-   "return": "2027-01-17",
+   "origin": "BTS",
+   "depart": "2027-01-07",
+   "return": "2027-01-09",
    "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 98,
+   "weekend": "07 Jan weekend",
+   "flight": 134,
    "hotel_night": 55,
    "hotel_total": 110,
-   "total": 208,
+   "total": 244,
    "target": 260,
-   "url": "https://www.aviasales.com/search/VIE1501PMI17011?t=FR17999955001800054300000980VIETSFPMI18001770001800186000000150PMIVIE_986149ddd89045b85f442f2e3358b2b2_8752&search_date=17122026&expected_price_uuid=01a28616-3e18-8031-2384-bff7e8672240&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QSf_GwSW72CM6rxc_hBBzQ&expected_price_source=share&expected_price_currency=eur&expected_price=98",
+   "url": "https://www.aviasales.com/search/BTS0701PMI09011?t=FR17993463001799389200000715BTSBCNPMI17995296001799595000001090PMIMXPBTS_dd74df75a6ae4d58c866590ea05b9606_11879&search_date=19122026&expected_price_uuid=01a28fc4-cbce-8031-67bc-31e43f205835&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wlWv_FF7LAlKM2SpN1ze_g&expected_price_source=share&expected_price_currency=eur&expected_price=134",
    "area": "Palma de Mallorca",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-15&checkout=2027-01-17&adults=1",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-07&checkout=2027-01-09&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Palma%20de%20Mallorca&checkin=2027-01-07&checkout=2027-01-09&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Palma%20de%20Mallorca/homes?checkin=2027-01-07&checkout=2027-01-09&adults=1",
    "flight_hours": 2.2,
    "sea_temp": 26,
-   "dep_time": "06:45",
-   "arr_time": "09:55",
-   "ret_dep_time": "09:10",
+   "dep_time": "18:25",
+   "arr_time": "21:45",
+   "ret_dep_time": "21:20",
    "timing_flags": [],
-   "airline": "FR",
+   "airline": "RR",
    "transfers": 1,
    "daily_spend": 55,
    "spend_total": 165,
-   "grand_total": 373,
+   "grand_total": 409,
    "reasons": [
     "below \u20ac260 target",
     "under \u20ac250 global cap"
@@ -4664,12 +4927,12 @@
    "return": "2027-01-17",
    "nights": 2,
    "weekend": "14 Jan weekend",
-   "flight": 82,
+   "flight": 75,
    "hotel_night": 50,
    "hotel_total": 100,
-   "total": 182,
+   "total": 175,
    "target": 250,
-   "url": "https://www.aviasales.com/search/BTS1501AGP17011?t=W618000027001800042300000660BTSNAPAGP18002166001800228900000205AGPBTS_02e015ffd7a0d2ab7a11b64af8a070b3_7257&search_date=22122026&expected_price_uuid=01a29ea3-ae98-8030-eda1-05268879d4ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oKMs3MjC8-ycHNDfL7KA6w&expected_price_source=share&expected_price_currency=eur&expected_price=82",
+   "url": "https://www.aviasales.com/search/BTS1501AGP17011?t=W618000027001800042300000660BTSNAPAGP18002166001800228900000205AGPBTS_02e015ffd7a0d2ab7a11b64af8a070b3_6629&search_date=25122026&expected_price_uuid=01a2ac07-4bfe-8031-2df3-61d39e4efac7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oKMs3MjC8-ycHNDfL7KA6w&expected_price_source=share&expected_price_currency=eur&expected_price=75",
    "area": "Malaga",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Malaga&checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -4684,7 +4947,7 @@
    "transfers": 1,
    "daily_spend": 45,
    "spend_total": 135,
-   "grand_total": 317,
+   "grand_total": 310,
    "reasons": [
     "below \u20ac250 target",
     "under \u20ac250 global cap"
@@ -4762,7 +5025,7 @@
    "reasons": [
     "below \u20ac240 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac273)"
+    "25%+ below 2-week avg (\u20ac263)"
    ]
   },
   {
@@ -4831,7 +5094,7 @@
    "spend_total": 135,
    "grand_total": 468,
    "reasons": [
-    "25%+ below 2-week avg (\u20ac477)"
+    "25%+ below 2-week avg (\u20ac449)"
    ]
   },
   {
@@ -4868,7 +5131,7 @@
    "grand_total": 440,
    "reasons": [
     "below \u20ac320 target",
-    "25%+ below 2-week avg (\u20ac455)"
+    "25%+ below 2-week avg (\u20ac438)"
    ]
   },
   {
@@ -4906,7 +5169,7 @@
    "reasons": [
     "below \u20ac240 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac266)"
+    "25%+ below 2-week avg (\u20ac258)"
    ]
   },
   {
@@ -4952,12 +5215,12 @@
    "return": "2027-01-18",
    "nights": 2,
    "weekend": "14 Jan weekend",
-   "flight": 31,
+   "flight": 29,
    "hotel_night": 30,
    "hotel_total": 60,
-   "total": 91,
+   "total": 89,
    "target": 210,
-   "url": "https://www.aviasales.com/search/BTS1601TIA18011?t=FR18001080001800113700000095BTSTIA18002655001800271500000100TIABTS_1be31f3c9443239dae2c614568932759_2735&search_date=22122026&expected_price_uuid=01a29e29-9525-8030-a8db-26ec8feca3ab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7-PNwzqIE_Q1uUug2CcLXg&expected_price_source=share&expected_price_currency=eur&expected_price=31",
+   "url": "https://www.aviasales.com/search/BTS1601TIA18011?t=FR18001080001800113700000095BTSTIA18002655001800271500000100TIABTS_1be31f3c9443239dae2c614568932759_2577&search_date=25122026&expected_price_uuid=01a2acdc-fe4f-8031-6b03-47f69edb0fc5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7-PNwzqIE_Q1uUug2CcLXg&expected_price_source=share&expected_price_currency=eur&expected_price=29",
    "area": "Durres",
    "booking_cheap": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
    "booking_top": "https://www.booking.com/searchresults.html?ss=Durres&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
@@ -4972,11 +5235,11 @@
    "transfers": 0,
    "daily_spend": 30,
    "spend_total": 90,
-   "grand_total": 181,
+   "grand_total": 179,
    "reasons": [
     "below \u20ac210 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac144)"
+    "25%+ below 2-week avg (\u20ac131)"
    ]
   },
   {
@@ -5015,37 +5278,75 @@
    ]
   },
   {
+   "dest": "BRI",
+   "name": "Bari / Puglia",
+   "country": "\ud83c\uddee\ud83c\uddf9 Italy",
+   "origin": "VIE",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "nights": 3,
+   "weekend": "21 Jan weekend",
+   "flight": 90,
+   "hotel_night": 50,
+   "hotel_total": 150,
+   "total": 240,
+   "target": 240,
+   "url": "https://www.aviasales.com/search/VIE2101BRI24011?t=FR18005406001800546300000095VIEBRI18007710001800802200000520BRIMXPLINVIE_a8da82259e4f53eaf007644167d204f2_7954&search_date=24122026&expected_price_uuid=01a2a72f-70c2-8030-6601-701ea4670782&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zcGncJCrN5Sp9A1MgvtHOg&expected_price_source=share&expected_price_currency=eur&expected_price=90",
+   "area": "Bari",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Bari&checkin=2027-01-21&checkout=2027-01-24&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Bari&checkin=2027-01-21&checkout=2027-01-24&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Bari/homes?checkin=2027-01-21&checkout=2027-01-24&adults=1",
+   "flight_hours": 1.5,
+   "sea_temp": 26,
+   "dep_time": "14:10",
+   "arr_time": "15:45",
+   "ret_dep_time": "06:10",
+   "timing_flags": [
+    "early_return"
+   ],
+   "airline": "FR",
+   "transfers": 0,
+   "daily_spend": 45,
+   "spend_total": 180,
+   "grand_total": 420,
+   "reasons": [
+    "below \u20ac240 target",
+    "under \u20ac250 global cap",
+    "25%+ below 2-week avg (\u20ac383)"
+   ]
+  },
+  {
    "dest": "MLA",
    "name": "Malta",
    "country": "\ud83c\uddf2\ud83c\uddf9 Malta",
    "origin": "BTS",
-   "depart": "2027-01-16",
-   "return": "2027-01-18",
+   "depart": "2027-01-08",
+   "return": "2027-01-10",
    "nights": 2,
-   "weekend": "14 Jan weekend",
-   "flight": 77,
+   "weekend": "07 Jan weekend",
+   "flight": 63,
    "hotel_night": 55,
    "hotel_total": 110,
-   "total": 187,
+   "total": 173,
    "target": 260,
-   "url": "https://www.aviasales.com/search/BTS1601MLA18011?t=FR18001299001800192600001045BTSTRNMLA18002667001800300900000570MLATRNBTS_0d02ffb85e165bcaf6c283839ebc7f5c_6791&search_date=18122026&expected_price_uuid=01a28a00-a095-8030-6dc7-10a93755cf42&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pwa-SsPbPBJaS-7KxmVfaA&expected_price_source=share&expected_price_currency=eur&expected_price=77",
+   "url": "https://www.aviasales.com/search/BTS0801MLA10011?t=FR17994171001799425500000140BTSMLA17995683001799576400000135MLABTS_fe1b7ffa91619a3043b7c24127110f73_5533&search_date=25122026&expected_price_uuid=01a2aabc-bf8a-8030-62f0-94917f510a75&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=35AbsREUYqpPcd2N4CMcug&expected_price_source=share&expected_price_currency=eur&expected_price=63",
    "area": "Malta",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-16&checkout=2027-01-18&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-16&checkout=2027-01-18&adults=1",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Malta&checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Malta/homes?checkin=2027-01-08&checkout=2027-01-10&adults=1",
    "flight_hours": 2.0,
    "sea_temp": 27,
-   "dep_time": "20:05",
-   "arr_time": "23:55",
-   "ret_dep_time": "10:05",
+   "dep_time": "14:05",
+   "arr_time": "16:25",
+   "ret_dep_time": "08:05",
    "timing_flags": [
-    "late_arrival"
+    "early_return"
    ],
    "airline": "FR",
-   "transfers": 1,
+   "transfers": 0,
    "daily_spend": 48,
    "spend_total": 144,
-   "grand_total": 331,
+   "grand_total": 317,
    "reasons": [
     "below \u20ac260 target",
     "under \u20ac250 global cap"
@@ -5084,7 +5385,7 @@
    "reasons": [
     "below \u20ac290 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac402)"
+    "25%+ below 2-week avg (\u20ac373)"
    ]
   },
   {
@@ -5092,20 +5393,20 @@
    "name": "Varna",
    "country": "\ud83c\udde7\ud83c\uddec Bulgaria",
    "origin": "BTS",
-   "depart": "2026-12-31",
-   "return": "2027-01-02",
+   "depart": "2027-01-07",
+   "return": "2027-01-09",
    "nights": 2,
-   "weekend": "31 Dec weekend",
-   "flight": 151,
+   "weekend": "07 Jan weekend",
+   "flight": 59,
    "hotel_night": 35,
    "hotel_total": 70,
-   "total": 221,
+   "total": 129,
    "target": 200,
-   "url": "https://www.aviasales.com/search/BTS3112VAR02011?t=W617987244001798734600000110BTSVAR17989197001798990200001235VARBGYMXPBTS_56d7e5581b6eef0ce35df7e1920230af_13307&search_date=21122026&expected_price_uuid=01a29a17-37ed-8030-a10a-3c4baff41f6d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ToAf9BgUR5gF4iYpOfdCag&expected_price_source=share&expected_price_currency=eur&expected_price=151",
+   "url": "https://www.aviasales.com/search/BTS0701VAR09011?t=W617993292001799339400000110BTSVAR17995245001799595000001235VARBGYMXPBTS_af67985caa0158f2effc404b4888a2b8_5167&search_date=24122026&expected_price_uuid=01a2a9a1-5ce3-8030-ac8d-1844eefd3045&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ToAf9BgUR5gF4iYpOfdCag&expected_price_source=share&expected_price_currency=eur&expected_price=59",
    "area": "Varna",
-   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Varna&checkin=2026-12-31&checkout=2027-01-02&group_adults=1&no_rooms=1&order=price",
-   "booking_top": "https://www.booking.com/searchresults.html?ss=Varna&checkin=2026-12-31&checkout=2027-01-02&group_adults=1&no_rooms=1&order=bayesian_review_score",
-   "airbnb": "https://www.airbnb.com/s/Varna/homes?checkin=2026-12-31&checkout=2027-01-02&adults=1",
+   "booking_cheap": "https://www.booking.com/searchresults.html?ss=Varna&checkin=2027-01-07&checkout=2027-01-09&group_adults=1&no_rooms=1&order=price",
+   "booking_top": "https://www.booking.com/searchresults.html?ss=Varna&checkin=2027-01-07&checkout=2027-01-09&group_adults=1&no_rooms=1&order=bayesian_review_score",
+   "airbnb": "https://www.airbnb.com/s/Varna/homes?checkin=2027-01-07&checkout=2027-01-09&adults=1",
    "flight_hours": 1.8,
    "sea_temp": 26,
    "dep_time": "13:40",
@@ -5116,9 +5417,11 @@
    "transfers": 0,
    "daily_spend": 30,
    "spend_total": 90,
-   "grand_total": 311,
+   "grand_total": 219,
    "reasons": [
-    "under \u20ac250 global cap"
+    "below \u20ac200 target",
+    "under \u20ac250 global cap",
+    "25%+ below 2-week avg (\u20ac266)"
    ]
   },
   {
@@ -5191,7 +5494,7 @@
    "reasons": [
     "below \u20ac270 target",
     "under \u20ac250 global cap",
-    "25%+ below 2-week avg (\u20ac374)"
+    "25%+ below 2-week avg (\u20ac357)"
    ]
   },
   {
@@ -5282,23 +5585,23 @@
     "dest": "PMI",
     "month": "2027-01",
     "origin": "VIE",
-    "flight": 98,
-    "depart": "2027-01-15",
+    "flight": 112,
+    "depart": "2027-01-01",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 318,
-    "url": "https://www.aviasales.com/search/VIE1501PMI17011?t=FR17999955001800054300000980VIETSFPMI18001770001800186000000150PMIVIE_986149ddd89045b85f442f2e3358b2b2_8752&search_date=17122026&expected_price_uuid=01a28616-3e18-8031-2384-bff7e8672240&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QSf_GwSW72CM6rxc_hBBzQ&expected_price_source=share&expected_price_currency=eur&expected_price=98"
+    "total_est": 332,
+    "url": "https://www.aviasales.com/search/VIE0101PMI05011?t=FR17987829001798791900000150VIEPMI17991891001799226000000615PMIBCNVIE_57b09c72d056da37f5409e27806cef21_9839&search_date=24122026&expected_price_uuid=01a2a8cb-3b5a-8030-e090-cbf7cedc5833&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ssWLPQKTw7G9VR0TbwGCAg&expected_price_source=share&expected_price_currency=eur&expected_price=112"
    },
    {
     "dest": "PMI",
     "month": "2027-02",
     "origin": "VIE",
-    "flight": 69,
-    "depart": "2027-02-07",
+    "flight": 66,
+    "depart": "2027-02-12",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 289,
-    "url": "https://www.aviasales.com/search/VIE0702PMI18021?t=FR18019800001801989000000150VIEPMI18029424001802951400000150PMIVIE_0535af403e811ad44d784b2adf32e732_6108&search_date=22122026&expected_price_uuid=01a29b16-1a1f-8030-a4a3-437ca3ea45e8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NKF4l_cEjo8Cml3WqI07tg&expected_price_source=share&expected_price_currency=eur&expected_price=69"
+    "total_est": 286,
+    "url": "https://www.aviasales.com/search/VIE1202PMI15021?t=FR18024117001802420700000150VIEPMI18027057001802714700000150PMIVIE_891e51fc145d194d8ff58284e2132583_5797&search_date=25122026&expected_price_uuid=01a2ad63-f73d-8031-6735-46aa79706c9f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4LcwDFDalc8XpnYV-qxMpg&expected_price_source=share&expected_price_currency=eur&expected_price=66"
    },
    {
     "dest": "PMI",
@@ -5361,12 +5664,12 @@
     "dest": "IBZ",
     "month": "2027-05",
     "origin": "VIE",
-    "flight": 226,
+    "flight": 225,
     "depart": "2027-05-08",
     "airline": "LW",
     "hotel_est": 280,
-    "total_est": 506,
-    "url": "https://www.aviasales.com/search/VIE0805IBZ16051?t=FR18097938001809819300000425VIEBCNIBZ18105093001810545600000605IBZBGYVIE_be9aa5b932d497fae1a73d4bbfd05e2d_19777&search_date=24122026&expected_price_uuid=01a2a820-cf73-8031-6aa8-7b49835c3a24&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c8ywjq5ldU2niIzPRHrEiQ&expected_price_source=share&expected_price_currency=eur&expected_price=226"
+    "total_est": 505,
+    "url": "https://www.aviasales.com/search/VIE0805IBZ16051?t=FR18097938001809819300000425VIEBCNIBZ18105093001810545600000605IBZBGYVIE_be9aa5b932d497fae1a73d4bbfd05e2d_19777&search_date=24122026&expected_price_uuid=01a2a820-cf73-8031-6aa8-7b49835c3a24&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c8ywjq5ldU2niIzPRHrEiQ&expected_price_source=share&expected_price_currency=eur&expected_price=225"
    },
    {
     "dest": "IBZ",
@@ -5394,12 +5697,12 @@
     "dest": "IBZ",
     "month": "2027-08",
     "origin": "VIE",
-    "flight": 172,
+    "flight": 166,
     "depart": "2027-08-13",
     "airline": "OS",
     "hotel_est": 520,
-    "total_est": 692,
-    "url": "https://www.aviasales.com/search/VIE1308IBZ19081?t=OS18181692001818178500000155VIEIBZ18186774001818686400000150IBZVIE_7912f27f6ccaae1aecbf7ef438bac81c_15165&search_date=23122026&expected_price_uuid=01a2a18e-5677-8040-641a-d07f60e0b020&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-0UwGfqGgQK7VWDpIi1WkQ&expected_price_source=share&expected_price_currency=eur&expected_price=172"
+    "total_est": 686,
+    "url": "https://www.aviasales.com/search/VIE1308IBZ19081?t=OS18181692001818178500000155VIEIBZ18186774001818686400000150IBZVIE_7912f27f6ccaae1aecbf7ef438bac81c_14572&search_date=25122026&expected_price_uuid=01a2ad1d-9925-8031-24f8-6c8380c9ed2d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-0UwGfqGgQK7VWDpIi1WkQ&expected_price_source=share&expected_price_currency=eur&expected_price=166"
    }
   ],
   "AGP": [
@@ -5519,45 +5822,45 @@
     "dest": "ALC",
     "month": "2027-01",
     "origin": "BTS",
-    "flight": 39,
-    "depart": "2027-01-18",
+    "flight": 45,
+    "depart": "2027-01-11",
     "airline": "W6",
     "hotel_est": 180,
-    "total_est": 219,
-    "url": "https://www.aviasales.com/search/BTS1801ALC22011?t=W618002508001800261900000185BTSALC18006102001800621000000180ALCBTS_ae84c2148cc710cd606d0cf47d14c09a_3449&search_date=22122026&expected_price_uuid=01a29e91-3d51-8030-a6ac-356f17e304b7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WDZdEwNZ_3AR89B5OCtkvw&expected_price_source=share&expected_price_currency=eur&expected_price=39"
+    "total_est": 225,
+    "url": "https://www.aviasales.com/search/BTS1101ALC15011?t=W617996460001799657100000185BTSALC18000054001800016200000180ALCBTS_782039d2b8af57400a87308ca2875f8c_3976&search_date=23122026&expected_price_uuid=01a2a39c-ca4c-8031-2b10-bee4e8030a12&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WDZdEwNZ_3AR89B5OCtkvw&expected_price_source=share&expected_price_currency=eur&expected_price=45"
    },
    {
     "dest": "ALC",
     "month": "2027-02",
     "origin": "BTS",
-    "flight": 74,
+    "flight": 69,
     "depart": "2027-02-05",
     "airline": "FR",
     "hotel_est": 180,
-    "total_est": 254,
-    "url": "https://www.aviasales.com/search/BTS0502ALC07021?t=FR18018069001801817400000175BTSALC18020355001802045400000165ALCBTS_765008cba3259e8349b3fc0788f597cc_6570&search_date=23122026&expected_price_uuid=01a2a1ef-3b40-8030-a298-244d549cd2e6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7vcB1n-pBTqLxi3yuA4HoA&expected_price_source=share&expected_price_currency=eur&expected_price=74"
+    "total_est": 249,
+    "url": "https://www.aviasales.com/search/BTS0502ALC07021?t=FR18018069001801817400000175BTSALC18020355001802045400000165ALCBTS_765008cba3259e8349b3fc0788f597cc_6060&search_date=25122026&expected_price_uuid=01a2ad0f-ecc9-8030-a08f-534b7dec4820&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7vcB1n-pBTqLxi3yuA4HoA&expected_price_source=share&expected_price_currency=eur&expected_price=69"
    },
    {
     "dest": "ALC",
     "month": "2027-03",
     "origin": "BTS",
-    "flight": 75,
+    "flight": 76,
     "depart": "2027-03-08",
     "airline": "W6",
     "hotel_est": 180,
-    "total_est": 255,
-    "url": "https://www.aviasales.com/search/BTS0803ALC12031?t=W618044844001804495500000185BTSALC18048438001804853700000165ALCBTS_c0d1dfd01498106e2a93a91859d18e31_6554&search_date=24122026&expected_price_uuid=01a2a83e-5d29-8031-6530-245ae9eeb2b8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rl8axSD6-ruKTFIkYza9fA&expected_price_source=share&expected_price_currency=eur&expected_price=75"
+    "total_est": 256,
+    "url": "https://www.aviasales.com/search/BTS0803ALC12031?t=W618044844001804495500000185BTSALC18048438001804853700000165ALCBTS_c0d1dfd01498106e2a93a91859d18e31_6637&search_date=25122026&expected_price_uuid=01a2abae-885b-8031-64d7-47bb51c71ec2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rl8axSD6-ruKTFIkYza9fA&expected_price_source=share&expected_price_currency=eur&expected_price=76"
    },
    {
     "dest": "ALC",
     "month": "2027-04",
-    "origin": "VIE",
-    "flight": 201,
-    "depart": "2027-04-01",
-    "airline": "JU",
+    "origin": "BTS",
+    "flight": 80,
+    "depart": "2027-04-02",
+    "airline": "W6",
     "hotel_est": 180,
-    "total_est": 381,
-    "url": "https://www.aviasales.com/search/VIE0104ALC04041?t=JU18065907001806657300001110VIEBEGALC18068484001806858600000170ALCVIE_c88bb4cd5a254940b1b32fdc0e0bd51c_17884&search_date=19122026&expected_price_uuid=01a28f6f-d512-8031-69ed-ad86adce1ea4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NgBaXRlEFnG7XRxx0EQwXg&expected_price_source=share&expected_price_currency=eur&expected_price=201"
+    "total_est": 260,
+    "url": "https://www.aviasales.com/search/BTS0204ALC05041?t=W618066441001806655200000185BTSALC18069171001806927300000170ALCBTS_aa75cd39b4420e704fb6f95aa7ae1a78_7050&search_date=25122026&expected_price_uuid=01a2aafd-ab3d-8030-ea6f-322d5daa3984&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=61hJqd-jKclnLQSy5FII2Q&expected_price_source=share&expected_price_currency=eur&expected_price=80"
    },
    {
     "dest": "ALC",
@@ -5595,13 +5898,13 @@
    {
     "dest": "ALC",
     "month": "2027-08",
-    "origin": "BTS",
-    "flight": 186,
-    "depart": "2027-08-29",
-    "airline": "FR",
+    "origin": "VIE",
+    "flight": 217,
+    "depart": "2027-08-01",
+    "airline": "JU",
     "hotel_est": 320,
-    "total_est": 506,
-    "url": "https://www.aviasales.com/search/BTS2908ALC05091?t=FR18195183001819529100000180BTSALC18201360001820145900000165ALCBTS_44528d96fb244d2dd3c15d927b7df9da_16547&search_date=18122026&expected_price_uuid=01a28681-6265-8031-2862-73b34a462401&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AMz8H9q3zkaurph-Xv5neA&expected_price_source=share&expected_price_currency=eur&expected_price=186"
+    "total_est": 537,
+    "url": "https://www.aviasales.com/search/VIE0108ALC04081?t=JU18171531001817238000001415VIEBEGALC18174150001817506500001525ALCMADVIE_879263e038931a98ade120009e5aafee_19380&search_date=20122026&expected_price_uuid=01a29335-7bb4-8030-e895-3f217563efe4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RW0RUuTsUgSxEjtYIU9v7g&expected_price_source=share&expected_price_currency=eur&expected_price=217"
    },
    {
     "dest": "ALC",
@@ -5653,23 +5956,23 @@
     "dest": "VLC",
     "month": "2027-01",
     "origin": "VIE",
-    "flight": 78,
+    "flight": 76,
     "depart": "2027-01-11",
     "airline": "FR",
     "hotel_est": 200,
-    "total_est": 278,
-    "url": "https://www.aviasales.com/search/VIE1101VLC21021?t=FR17996481001799658300000170VIEVLC18032028001803212400000160VLCVIE_bc56a2d2509f9b8e5b5d516b2803235f_6875&search_date=22122026&expected_price_uuid=01a29d13-28af-8031-6736-1526ce62f30c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XYb7ocLNN464ojK9ksR1qg&expected_price_source=share&expected_price_currency=eur&expected_price=78"
+    "total_est": 276,
+    "url": "https://www.aviasales.com/search/VIE1101VLC13011?t=FR17996481001799658300000170VIEVLC17998233001799851800000475VLCMXPLINVIE_c67caa9a657e850439d708c36ccf0024_6675&search_date=24122026&expected_price_uuid=01a2a92e-09e9-8031-6ee9-5da181b5d3de&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1GEC3vbGuj-c4MP9wbrmgQ&expected_price_source=share&expected_price_currency=eur&expected_price=76"
    },
    {
     "dest": "VLC",
     "month": "2027-02",
     "origin": "VIE",
-    "flight": 72,
-    "depart": "2027-02-19",
+    "flight": 73,
+    "depart": "2027-02-21",
     "airline": "FR",
     "hotel_est": 200,
-    "total_est": 272,
-    "url": "https://www.aviasales.com/search/VIE1902VLC22021?t=FR18030162001803026400000170VIEVLC18033378001803374700000615VLCMXPVIE_2f7c5f934ed12a0686094dca15e32926_6401&search_date=22122026&expected_price_uuid=01a29ccb-b3d6-8031-259b-79a4bd17baae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=41-X2UaDVlAkqty1kkbULA&expected_price_source=share&expected_price_currency=eur&expected_price=72"
+    "total_est": 273,
+    "url": "https://www.aviasales.com/search/VIE2102VLC26021?t=FR18031908001803201000000170VIEVLC18036579001803667500000160VLCVIE_9089670390255d89e626348a119e562d_6503&search_date=24122026&expected_price_uuid=01a2a72d-4669-8031-2aac-c852d2a734d1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uxLq4B3pRuV7s4sHA-aL8w&expected_price_source=share&expected_price_currency=eur&expected_price=73"
    },
    {
     "dest": "VLC",
@@ -5697,23 +6000,12 @@
     "dest": "VLC",
     "month": "2027-05",
     "origin": "VIE",
-    "flight": 120,
-    "depart": "2027-05-04",
-    "airline": "FR",
+    "flight": 170,
+    "depart": "2027-05-01",
+    "airline": "JU",
     "hotel_est": 200,
-    "total_est": 320,
-    "url": "https://www.aviasales.com/search/VIE0405VLC11051?t=FR18094671001809506700000660VIEPMIVLC18100734001810116000000710VLCFCOVIE_1fb7c1d1d43e8ab17f19250699ff1ce6_10654&search_date=18122026&expected_price_uuid=01a2883f-8dd9-8030-e881-7ba88d6f2264&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A6LWzeoS7dAWQ1X-QA9wWw&expected_price_source=share&expected_price_currency=eur&expected_price=120"
-   },
-   {
-    "dest": "VLC",
-    "month": "2027-06",
-    "origin": "VIE",
-    "flight": 129,
-    "depart": "2027-06-01",
-    "airline": "FR",
-    "hotel_est": 320,
-    "total_est": 449,
-    "url": "https://www.aviasales.com/search/VIE0106VLC04061?t=IB18118668001811876700000165VIEVLC18121023001812121200000315VLCMADVIE_dc97e68ee17cd3248890473fbcd7e8f2_11461&search_date=18122026&expected_price_uuid=01a287b7-c91c-8031-6b37-80dfb728b73d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U5QgWYqMlmls49IRWdxM_A&expected_price_source=share&expected_price_currency=eur&expected_price=129"
+    "total_est": 370,
+    "url": "https://www.aviasales.com/search/VIE0105VLC04051?t=JU18092043001809288600001405VIEBEGVLC18094593001809468900000160VLCVIE_702943099eeb677f03d926f8e74656c6_15072&search_date=19122026&expected_price_uuid=01a28c70-99d5-8031-6d95-54010d354b10&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W0DGOJZwTjEYykmhUJkVHQ&expected_price_source=share&expected_price_currency=eur&expected_price=170"
    },
    {
     "dest": "VLC",
@@ -5736,28 +6028,6 @@
     "hotel_est": 320,
     "total_est": 519,
     "url": "https://www.aviasales.com/search/VIE3108VLC05091?t=LX18197310001819757100000435VIEZRHVLC18201240001820139000000250VLCZRHVIE_e88054c3fe427253f67df4e7abbed482_17640&search_date=18122026&expected_price_uuid=01a28a93-57d4-8031-65ff-5779923d5692&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AWE_8nsp0dE_m18hztI5jQ&expected_price_source=share&expected_price_currency=eur&expected_price=199"
-   },
-   {
-    "dest": "VLC",
-    "month": "2027-09",
-    "origin": "VIE",
-    "flight": 220,
-    "depart": "2027-09-01",
-    "airline": "VY",
-    "hotel_est": 320,
-    "total_est": 540,
-    "url": "https://www.aviasales.com/search/VIE0109VLC04091?t=OS18197985001819874700001270VIEBCNIBZVLC18200832001820092500000155VLCVIE_c648964caa728981c4ca58f87b5e2213_19549&search_date=18122026&expected_price_uuid=01a28753-08ec-8030-e386-75989e706b48&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KwLDsU6WICuTsOMtS-w31w&expected_price_source=share&expected_price_currency=eur&expected_price=220"
-   },
-   {
-    "dest": "VLC",
-    "month": "2027-11",
-    "origin": "VIE",
-    "flight": 229,
-    "depart": "2027-11-26",
-    "airline": "IB",
-    "hotel_est": 200,
-    "total_est": 429,
-    "url": "https://www.aviasales.com/search/VIE2611VLC01121?t=IB18272583001827306300000800VIEMADVLC18276411001827701700001010VLCMADVIE_a920af90f608ccad5b409a697cef8e49_20401&search_date=18122026&expected_price_uuid=01a287dc-0eda-8031-22de-a084d57d9c50&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gFDophntI0_QfWwP9-PPCg&expected_price_source=share&expected_price_currency=eur&expected_price=229"
    }
   ],
   "BCN": [
@@ -5765,23 +6035,23 @@
     "dest": "BCN",
     "month": "2026-12",
     "origin": "BTS",
-    "flight": 109,
-    "depart": "2026-12-24",
+    "flight": 152,
+    "depart": "2026-12-30",
     "airline": "W6",
     "hotel_est": 280,
-    "total_est": 389,
-    "url": "https://www.aviasales.com/search/BTS2412BCN29121?t=W617981418001798235700001565BTSPMOBCN17985468001798556100000155BCNBTS_50156f131e03fcc77d8d613215e7313c_9680&search_date=18122026&expected_price_uuid=01a28a1c-5243-8030-e4d0-3a179087033c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gu7jH3MIgxeykhW5QwobVg&expected_price_source=share&expected_price_currency=eur&expected_price=109"
+    "total_est": 432,
+    "url": "https://www.aviasales.com/search/BTS3012BCN02011?t=W617986212001798630200000150BTSBCN17988822001798890900000145BCNBTS_768d68699a33cd02d0b735148c2a95e3_13550&search_date=21122026&expected_price_uuid=01a295f8-0f36-8031-6f28-72488dd2b94d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0ecl6Nta2FmQyKM_g7brNQ&expected_price_source=share&expected_price_currency=eur&expected_price=152"
    },
    {
     "dest": "BCN",
     "month": "2027-01",
     "origin": "BTS",
-    "flight": 31,
+    "flight": 33,
     "depart": "2027-01-11",
     "airline": "FR",
     "hotel_est": 280,
-    "total_est": 311,
-    "url": "https://www.aviasales.com/search/BTS1101BCN14011?t=FR17996463001799654700000140BTSBCN17999622001799970900000145BCNBTS_e3b5833fd0aa60def8ad885bacfcbc58_2762&search_date=22122026&expected_price_uuid=01a29e95-e69e-8031-28be-3ab09085993c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NYFa_Rs9gV59hWZIrddXAg&expected_price_source=share&expected_price_currency=eur&expected_price=31"
+    "total_est": 313,
+    "url": "https://www.aviasales.com/search/BTS1101BCN14011?t=FR17996463001799654700000140BTSBCN17999622001799970900000145BCNBTS_e3b5833fd0aa60def8ad885bacfcbc58_2870&search_date=24122026&expected_price_uuid=01a2a850-7d18-8031-6855-12c09c0202be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NYFa_Rs9gV59hWZIrddXAg&expected_price_source=share&expected_price_currency=eur&expected_price=33"
    },
    {
     "dest": "BCN",
@@ -5820,12 +6090,12 @@
     "dest": "BCN",
     "month": "2027-05",
     "origin": "BTS",
-    "flight": 95,
+    "flight": 86,
     "depart": "2027-05-30",
     "airline": "W6",
     "hotel_est": 280,
-    "total_est": 375,
-    "url": "https://www.aviasales.com/search/BTS3005BCN12061?t=W618116676001811676600000150BTSBCN18127794001812788400000150BCNBTS_207f7ac6e95ed4070fce2aff2066bc7a_8403&search_date=24122026&expected_price_uuid=01a2a6e5-5190-8030-2124-83b3c1b51f22&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lt5486QAIirq9F9dlSfRhw&expected_price_source=share&expected_price_currency=eur&expected_price=95"
+    "total_est": 366,
+    "url": "https://www.aviasales.com/search/BTS3005BCN12061?t=W618116676001811676600000150BTSBCN18127794001812788400000150BCNBTS_207f7ac6e95ed4070fce2aff2066bc7a_7553&search_date=25122026&expected_price_uuid=01a2ac0d-2703-8030-e1c3-b3c8f3d94399&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lt5486QAIirq9F9dlSfRhw&expected_price_source=share&expected_price_currency=eur&expected_price=86"
    },
    {
     "dest": "BCN",
@@ -5875,12 +6145,12 @@
     "dest": "BCN",
     "month": "2027-10",
     "origin": "BTS",
-    "flight": 48,
-    "depart": "2027-10-11",
+    "flight": 84,
+    "depart": "2027-10-01",
     "airline": "W6",
     "hotel_est": 280,
-    "total_est": 328,
-    "url": "https://www.aviasales.com/search/BTS1110BCN14101?t=W618232452001823254200000150BTSBCN18235161001823525400000155BCNBTS_bce4760366b806459ed55a900ba1cb00_4252&search_date=18122026&expected_price_uuid=01a288fa-2f31-8030-ee62-932c6e332c19&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NW3y-7KlM_dq_KNj6VmmcQ&expected_price_source=share&expected_price_currency=eur&expected_price=48"
+    "total_est": 364,
+    "url": "https://www.aviasales.com/search/BTS0110BCN04101?t=W618223812001822390200000150BTSBCN18226521001822661400000155BCNBTS_ea3e05a8568d2ad05cd04e893f6d6d52_7458&search_date=20122026&expected_price_uuid=01a293ba-ad40-8031-6e59-8965d4260085&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NW3y-7KlM_dq_KNj6VmmcQ&expected_price_source=share&expected_price_currency=eur&expected_price=84"
    },
    {
     "dest": "BCN",
@@ -5898,13 +6168,13 @@
    {
     "dest": "TFS",
     "month": "2026-12",
-    "origin": "BTS",
-    "flight": 324,
-    "depart": "2026-12-24",
-    "airline": "W6",
+    "origin": "VIE",
+    "flight": 294,
+    "depart": "2026-12-27",
+    "airline": "LS",
     "hotel_est": 340,
-    "total_est": 664,
-    "url": "https://www.aviasales.com/search/BTS2412TFS27121?t=W417981385001798193100000970BTSFCOTFS17983686001798413000000680TFSFCOBTS_323466e01791b897d50e3e8a7854ed2b_28883&search_date=20122026&expected_price_uuid=01a29569-4f24-8031-2bca-cebb6e954fa1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pO2XgWj8pufKmNwXREexrA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=324"
+    "total_est": 634,
+    "url": "https://www.aviasales.com/search/VIE2712TFS29121?t=LS17983995001798462200001105VIEEDITFS17985519001798654800001655TFSEDIVIE_0a3ac3dc3f9a9b80e4f738e9f8368ec1_25842&search_date=25122026&expected_price_uuid=01a2ad27-6bf0-8030-64e8-a06cc3131652&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GefLhYI696djP4Hh5ta9Kw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=294"
    },
    {
     "dest": "TFS",
@@ -5943,12 +6213,12 @@
     "dest": "TFS",
     "month": "2027-05",
     "origin": "VIE",
-    "flight": 249,
+    "flight": 243,
     "depart": "2027-05-28",
     "airline": "FR",
     "hotel_est": 200,
-    "total_est": 449,
-    "url": "https://www.aviasales.com/search/VIE2805TFS11061?t=FR18115311001811546400000315VIETFS18127416001812786300000685TFSMXPVIE_912ff122110993413ea9c91c49237936_22082&search_date=22122026&expected_price_uuid=01a29dad-54a8-8040-6e70-811efad986eb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4ZLjLIniK5EhGxYu3SbEVQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=249"
+    "total_est": 443,
+    "url": "https://www.aviasales.com/search/VIE2805TFS11061?t=FR18115311001811546400000315VIETFS18127416001812807300001035TFSMXPLINVIE_55f99ac6c30791bde9b4895d55cd9a0f_21336&search_date=25122026&expected_price_uuid=01a2acb3-5b3b-8030-e3c6-ac5f39ae416c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Wj8YC8IJFwP2hQP46L_JUw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=243"
    }
   ],
   "LPA": [
@@ -5998,17 +6268,6 @@
    },
    {
     "dest": "LPA",
-    "month": "2027-04",
-    "origin": "VIE",
-    "flight": 275,
-    "depart": "2027-04-01",
-    "airline": "JU",
-    "hotel_est": 200,
-    "total_est": 475,
-    "url": "https://www.aviasales.com/search/VIE0104LPA04041?t=VY18066123001806742800002235VIEBEGBCNLPA18068382001806874200000540LPABCNVIE_dc990590444a91f6cd24e6afc56df342_24507&search_date=18122026&expected_price_uuid=01a287ec-3a85-8030-e519-769068227947&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bmDMI58A7f8JLtxhEgcAjw&expected_price_source=share&expected_price_currency=eur&expected_price=275"
-   },
-   {
-    "dest": "LPA",
     "month": "2027-05",
     "origin": "VIE",
     "flight": 226,
@@ -6039,28 +6298,6 @@
     "hotel_est": 200,
     "total_est": 510,
     "url": "https://www.aviasales.com/search/VIE0107LPA04071?t=FR18144225001814437500000310VIELPA18146979001814776800001255LPAAMSVIE_6835ee0d9c8d7044980b59969a9146ab_27529&search_date=21122026&expected_price_uuid=01a297f3-e70b-8031-634f-5e4add3aa1f0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fFUxkOigZn5CHnLXMUNI6g&expected_price_source=share&expected_price_currency=eur&expected_price=310"
-   },
-   {
-    "dest": "LPA",
-    "month": "2027-09",
-    "origin": "VIE",
-    "flight": 304,
-    "depart": "2027-09-01",
-    "airline": "VY",
-    "hotel_est": 200,
-    "total_est": 504,
-    "url": "https://www.aviasales.com/search/VIE0109LPA04091?t=VY18197985001819841400000775VIEBCNLPA18200496001820144400001520LPAOVDMADVIE_87e452457274a25102d820f5881e4fb6_27016&search_date=18122026&expected_price_uuid=01a287db-4967-8030-abd4-83df85870623&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BOcJnbBV7npnFigvxczfxA&expected_price_source=share&expected_price_currency=eur&expected_price=304"
-   },
-   {
-    "dest": "LPA",
-    "month": "2027-10",
-    "origin": "VIE",
-    "flight": 242,
-    "depart": "2027-10-01",
-    "airline": "IB",
-    "hotel_est": 200,
-    "total_est": 442,
-    "url": "https://www.aviasales.com/search/VIE0110LPA04101?t=HV18224199001822442400000435VIEMADLPA18226467001822688400000635LPAAMSVIE_aa4b05f9e82c9981b6bd526ef16b1f8c_21504&search_date=18122026&expected_price_uuid=01a287c9-b0a3-8030-2d36-2167a4ba2cb9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8BGYrkHZ8yG2ldCojhOqGA&expected_price_source=share&expected_price_currency=eur&expected_price=242"
    }
   ],
   "FUE": [
@@ -6152,7 +6389,7 @@
     "airline": "W6",
     "hotel_est": 220,
     "total_est": 273,
-    "url": "https://www.aviasales.com/search/BTS1203ATH15031?t=W618048813001804893000000135BTSATH18051546001805159100000135ATHBTS_e4292446c17c3836f9434e06036c1a69_4688&search_date=24122026&expected_price_uuid=01a2a6c5-ed61-8030-67a8-a4d8ced5a24b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nr5WWRpkC3hPCAKOIAjWig&expected_price_source=share&expected_price_currency=eur&expected_price=53"
+    "url": "https://www.aviasales.com/search/BTS1203ATH15031?t=W618048813001804893000000135BTSATH18051546001805159100000135ATHBTS_e4292446c17c3836f9434e06036c1a69_4655&search_date=25122026&expected_price_uuid=01a2abf2-2a15-8030-2d64-a18a81a0af50&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nr5WWRpkC3hPCAKOIAjWig&expected_price_source=share&expected_price_currency=eur&expected_price=53"
    },
    {
     "dest": "ATH",
@@ -6189,6 +6426,17 @@
    },
    {
     "dest": "ATH",
+    "month": "2027-07",
+    "origin": "BTS",
+    "flight": 76,
+    "depart": "2027-07-14",
+    "airline": "W6",
+    "hotel_est": 340,
+    "total_est": 416,
+    "url": "https://www.aviasales.com/search/BTS1407ATH21071?t=W618155949001815606600000135BTSATH18162138001816218900000145ATHBTS_3ffd3734130a7e553c875a3c5d48539f_6675&search_date=25122026&expected_price_uuid=01a2ab97-1b57-8030-af0f-dc0a840dba5c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OG19BV6VlTcaWf0uKMURFg&expected_price_source=share&expected_price_currency=eur&expected_price=76"
+   },
+   {
+    "dest": "ATH",
     "month": "2027-08",
     "origin": "VIE",
     "flight": 122,
@@ -6196,7 +6444,18 @@
     "airline": "OS",
     "hotel_est": 340,
     "total_est": 462,
-    "url": "https://www.aviasales.com/search/VIE1708ATH31081?t=OS18185049001818516300000130VIEATH18196938001819698000000130ATHVIE_f05a313584c19010d3d34069345f2bbe_10801&search_date=21122026&expected_price_uuid=01a297f8-e210-8031-2b25-d35529acfe21&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1Iua_jqbmF26Ufey9rn7rg&expected_price_source=share&expected_price_currency=eur&expected_price=122"
+    "url": "https://www.aviasales.com/search/VIE1708ATH31081?t=OS18185049001818516300000130VIEATH18196938001819698000000130ATHVIE_f05a313584c19010d3d34069345f2bbe_10733&search_date=25122026&expected_price_uuid=01a2acf6-2651-8030-ac74-f4f1e188a27f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1Iua_jqbmF26Ufey9rn7rg&expected_price_source=share&expected_price_currency=eur&expected_price=122"
+   },
+   {
+    "dest": "ATH",
+    "month": "2027-09",
+    "origin": "BTS",
+    "flight": 100,
+    "depart": "2027-09-01",
+    "airline": "W6",
+    "hotel_est": 340,
+    "total_est": 440,
+    "url": "https://www.aviasales.com/search/BTS0109ATH17091?t=W618198285001819840200000135BTSATH18212250001821230100000145ATHBTS_5b9f2e89b99bc0470e75fafee6590db5_8765&search_date=24122026&expected_price_uuid=01a2a957-82ea-8040-6155-adc8c8e81600&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lr54XdqrW6Ji2_ATsDdOrw&expected_price_source=share&expected_price_currency=eur&expected_price=100"
    },
    {
     "dest": "ATH",
@@ -6226,12 +6485,12 @@
     "dest": "SKG",
     "month": "2027-01",
     "origin": "VIE",
-    "flight": 78,
-    "depart": "2027-01-10",
+    "flight": 112,
+    "depart": "2027-01-24",
     "airline": "FR",
     "hotel_est": 180,
-    "total_est": 258,
-    "url": "https://www.aviasales.com/search/VIE1001SKG14011?t=FR17996061001799616300000110VIESKG17999595001799962800000115SKGVIE_889a075edc3fc03ca0d79e5ec6d6dab7_6973&search_date=17122026&expected_price_uuid=01a28508-92a8-8031-2df8-1695f19b82e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Naj0Uq5Bv1PBjMPb354aJg&expected_price_source=share&expected_price_currency=eur&expected_price=78"
+    "total_est": 292,
+    "url": "https://www.aviasales.com/search/VIE2401SKG31011?t=FR18008157001800825900000110VIESKG18014322001801435500000115SKGVIE_c9f18cec71972bf74e9bd9ce971a4d04_9978&search_date=21122026&expected_price_uuid=01a2971a-6013-8030-24a3-85a4b4c0ff19&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HO6lfjqp2msidvoGuUCn_w&expected_price_source=share&expected_price_currency=eur&expected_price=112"
    },
    {
     "dest": "SKG",
@@ -6261,45 +6520,12 @@
     "dest": "HER",
     "month": "2026-12",
     "origin": "VIE",
-    "flight": 330,
+    "flight": 291,
     "depart": "2026-12-26",
     "airline": "LH",
     "hotel_est": 180,
-    "total_est": 510,
-    "url": "https://www.aviasales.com/search/VIE2612HER06011?t=LH17982720001798295700000335VIEFRAHER17992506001799269500000375HERFRAVIE_4be7d9040bd5ac7f7db7ca953b12a046_29182&search_date=24122026&expected_price_uuid=01a2a699-30ff-8030-e4cd-8dd31696ccfa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5iEwDAlYhTQNNQm1Tuf9GA&expected_price_source=share&expected_price_currency=eur&expected_price=330"
-   },
-   {
-    "dest": "HER",
-    "month": "2027-03",
-    "origin": "VIE",
-    "flight": 262,
-    "depart": "2027-03-01",
-    "airline": "A3",
-    "hotel_est": 180,
-    "total_est": 442,
-    "url": "https://www.aviasales.com/search/VIE0103HER04031?t=GQ18038985001803930600000475VIEATHHER18041967001804240200000785HERATHVIE_6c57e9615e1e5a18a2febc6c0655a06e_23209&search_date=18122026&expected_price_uuid=01a28950-bbb2-8030-6b64-e6fa9c713b8e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9HDgEmRK8aUy5SGOH7wcGg&expected_price_source=share&expected_price_currency=eur&expected_price=262"
-   },
-   {
-    "dest": "HER",
-    "month": "2027-04",
-    "origin": "VIE",
-    "flight": 158,
-    "depart": "2027-04-01",
-    "airline": "FR",
-    "hotel_est": 180,
-    "total_est": 338,
-    "url": "https://www.aviasales.com/search/VIE0104HER04041?t=FR18066000001806612600000150VIEHER18068280001806843600000320HERATHVIE_2fa2f799fecbb65e550c18dd71a80e9b_13984&search_date=18122026&expected_price_uuid=01a28910-450b-8031-2c4e-bb57dfcaac0f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0AEXojyiamvzAmvjyW2fCg&expected_price_source=share&expected_price_currency=eur&expected_price=158"
-   },
-   {
-    "dest": "HER",
-    "month": "2027-05",
-    "origin": "VIE",
-    "flight": 189,
-    "depart": "2027-05-01",
-    "airline": "XR",
-    "hotel_est": 180,
-    "total_est": 369,
-    "url": "https://www.aviasales.com/search/VIE0105HER04051?t=XR18091938001809207900000175VIEHER18094251001809431100000160HERVIE_b51eb470dd351d0fd186ca0dd667535e_16713&search_date=18122026&expected_price_uuid=01a288c6-33c5-8030-2f63-269bfdc6034e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bFTeyEoEHbMXkKbb75AQuQ&expected_price_source=share&expected_price_currency=eur&expected_price=189"
+    "total_est": 471,
+    "url": "https://www.aviasales.com/search/VIE2612HER06011?t=LH17983062001798374300001075VIEMUCHER17992506001799269500000375HERFRAVIE_82ae519aae5d1eb025cdb0315ac27b7a_25557&search_date=25122026&expected_price_uuid=01a2abc0-8b63-8030-61dc-d180b885631c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DKYTmxQU_wfwg5--uMGljw&expected_price_source=share&expected_price_currency=eur&expected_price=291"
    },
    {
     "dest": "HER",
@@ -6311,39 +6537,6 @@
     "hotel_est": 320,
     "total_est": 486,
     "url": "https://www.aviasales.com/search/VIE1306HER20061?t=JU18128790001812898500000265VIEBEGHER18135060001813587300001415HERBEGVIE_f74d36f3d4d5ea67ff27a1881a9de6f5_14684&search_date=18122026&expected_price_uuid=01a2896d-e21a-8030-edb2-5274f8a51f22&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=niSnvYfQew0yMU5PHRc2cQ&expected_price_source=share&expected_price_currency=eur&expected_price=166"
-   },
-   {
-    "dest": "HER",
-    "month": "2027-07",
-    "origin": "VIE",
-    "flight": 214,
-    "depart": "2027-07-01",
-    "airline": "FR",
-    "hotel_est": 320,
-    "total_est": 534,
-    "url": "https://www.aviasales.com/search/VIE0107HER04071?t=FR18144624001814475000000150VIEHER18147156001814796900001415HERBEGVIE_c4684f3ca56a5980c26c18b2976dc878_18912&search_date=18122026&expected_price_uuid=01a28903-a59d-8030-a33e-3a33cb0151b3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LpruqxBMXmF7gCPqmlwgWw&expected_price_source=share&expected_price_currency=eur&expected_price=214"
-   },
-   {
-    "dest": "HER",
-    "month": "2027-08",
-    "origin": "VIE",
-    "flight": 215,
-    "depart": "2027-08-01",
-    "airline": "JU",
-    "hotel_est": 320,
-    "total_est": 535,
-    "url": "https://www.aviasales.com/search/VIE0108HER04081?t=GQ18171126001817132100000265VIEBEGHER18174183001817470800000935HERATHVIE_9567bc56d9e05cff1c9f7ed39596ac36_18973&search_date=18122026&expected_price_uuid=01a2890b-b906-8030-a9c8-63be66fee6db&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7H5--0N2axwJ3HZup7zhMA&expected_price_source=share&expected_price_currency=eur&expected_price=215"
-   },
-   {
-    "dest": "HER",
-    "month": "2027-09",
-    "origin": "VIE",
-    "flight": 262,
-    "depart": "2027-09-01",
-    "airline": "XR",
-    "hotel_est": 320,
-    "total_est": 582,
-    "url": "https://www.aviasales.com/search/VIE0109HER04091?t=XR18198210001819835100000175VIEHER18200376001820054400000340HERATHVIE_79bf3edb80c2bc6a4894d51151b8a16b_23177&search_date=18122026&expected_price_uuid=01a288c0-a1fa-8031-6794-c7e0b7bd5799&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kJFpmqn29ibxGn17JdhJeg&expected_price_source=share&expected_price_currency=eur&expected_price=262"
    }
   ],
   "RHO": [
@@ -6351,12 +6544,12 @@
     "dest": "RHO",
     "month": "2027-05",
     "origin": "VIE",
-    "flight": 131,
-    "depart": "2027-05-24",
-    "airline": "FR",
+    "flight": 217,
+    "depart": "2027-05-23",
+    "airline": "GQ",
     "hotel_est": 180,
-    "total_est": 311,
-    "url": "https://www.aviasales.com/search/VIE2405RHO03061?t=FR18111426001811155200000150VIERHO18120591001812065700000170RHOVIE_3622a91abaf57fd9766e9a51b84b2cb7_11640&search_date=18122026&expected_price_uuid=01a28771-190a-8031-27e5-bd333c49e63b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LW3se0QLape6zJt-e_KEwQ&expected_price_source=share&expected_price_currency=eur&expected_price=131"
+    "total_est": 397,
+    "url": "https://www.aviasales.com/search/VIE2305RHO03061?t=FR18110808001811108100000395VIEATHRHO18120591001812065700000170RHOVIE_771b2b13f3445b11f1bddd252a13d7e6_19309&search_date=19122026&expected_price_uuid=01a28cc6-068c-8030-65d1-2504c3ede217&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbahiCp-97xPBtFDriVpFg&expected_price_source=share&expected_price_currency=eur&expected_price=217"
    }
   ],
   "JTR": [
@@ -6397,23 +6590,23 @@
     "dest": "JTR",
     "month": "2027-06",
     "origin": "BTS",
-    "flight": 220,
+    "flight": 205,
     "depart": "2027-06-23",
     "airline": "W6",
     "hotel_est": 600,
-    "total_est": 820,
-    "url": "https://www.aviasales.com/search/BTS2306JTR27061?t=W618137805001813823700000660BTSATHJTR18140883001814120700000600JTRNAPBTS_2ca57bdf8a754db8fd1d9177aa539d5e_19444&search_date=23122026&expected_price_uuid=01a2a45f-6328-8030-e8e5-3d97d21c0fe0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z5DKUin1HYICXRell-vikg&expected_price_source=share&expected_price_currency=eur&expected_price=220"
+    "total_est": 805,
+    "url": "https://www.aviasales.com/search/BTS2306JTR26061?t=W618137805001813823700000660BTSATHJTR18140019001814030100000530JTRNAPBTS_7a6c0aca74a7a1e810a245d229cfabd9_18006&search_date=24122026&expected_price_uuid=01a2a8bd-c175-8040-a1c0-8234bcfbcf9a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mAQexKXyvFCPgMX8PJ99xA&expected_price_source=share&expected_price_currency=eur&expected_price=205"
    },
    {
     "dest": "JTR",
     "month": "2027-09",
     "origin": "VIE",
-    "flight": 219,
+    "flight": 218,
     "depart": "2027-09-13",
     "airline": "FR",
     "hotel_est": 600,
-    "total_est": 819,
-    "url": "https://www.aviasales.com/search/VIE1309JTR18091?t=FR18208515001820863800000145VIEJTR18212526001821302100000885JTRATHVIE_087ea6a04bdf8d52c07994a7f1ee9517_19415&search_date=24122026&expected_price_uuid=01a2a732-cf12-8030-e8d5-f2dc35ceb56a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GEFNtmN-9v-wwXVJ4jCDzQ&expected_price_source=share&expected_price_currency=eur&expected_price=219"
+    "total_est": 818,
+    "url": "https://www.aviasales.com/search/VIE1309JTR18091?t=FR18208515001820863800000145VIEJTR18212526001821302100000885JTRATHVIE_087ea6a04bdf8d52c07994a7f1ee9517_19168&search_date=25122026&expected_price_uuid=01a2ac5e-f2d9-8031-6668-58b069ce8eee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GEFNtmN-9v-wwXVJ4jCDzQ&expected_price_source=share&expected_price_currency=eur&expected_price=218"
    }
   ],
   "CFU": [
@@ -6561,6 +6754,63 @@
     "hotel_est": 380,
     "total_est": 549,
     "url": "https://www.aviasales.com/search/VIE0106SPU04061?t=JU18118422001811860500000305VIEBEGSPU18121224001812139800000290SPUBEGVIE_8c3159958bfa9bfce6a35f56e8c9fc54_15042&search_date=20122026&expected_price_uuid=01a292d9-db03-8030-aeca-ed1c8d5015e6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cpWDUWDc4w-P753YxhWH5w&expected_price_source=share&expected_price_currency=eur&expected_price=169"
+   },
+   {
+    "dest": "SPU",
+    "month": "2027-07",
+    "origin": "VIE",
+    "flight": 166,
+    "depart": "2027-07-01",
+    "airline": "OU",
+    "hotel_est": 380,
+    "total_est": 546,
+    "url": "https://www.aviasales.com/search/VIE0107SPU04071?t=OU18144354001814445900000175VIEZAGSPU18147243001814728500000070SPUVIE_9c41348452a432fe87d68a34c54c9755_14736&search_date=19122026&expected_price_uuid=01a28bf1-3442-8030-e25b-36c69f18c4c6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mxDYAoEdx3IpqqHUpNSQQQ&expected_price_source=share&expected_price_currency=eur&expected_price=166"
+   },
+   {
+    "dest": "SPU",
+    "month": "2027-08",
+    "origin": "VIE",
+    "flight": 166,
+    "depart": "2027-08-01",
+    "airline": "OU",
+    "hotel_est": 380,
+    "total_est": 546,
+    "url": "https://www.aviasales.com/search/VIE0108SPU04081?t=OU18171510001817154900000065VIESPU18173601001817370300000170SPUZAGVIE_72fcd7b7b013b41ac26ec223e49dfc23_14736&search_date=19122026&expected_price_uuid=01a28bf6-624d-8030-22c1-aaf44dd18ffc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5XGWcgszowIVJ2MGhmfvSg&expected_price_source=share&expected_price_currency=eur&expected_price=166"
+   },
+   {
+    "dest": "SPU",
+    "month": "2027-09",
+    "origin": "VIE",
+    "flight": 165,
+    "depart": "2027-09-01",
+    "airline": "OU",
+    "hotel_est": 380,
+    "total_est": 545,
+    "url": "https://www.aviasales.com/search/VIE0109SPU04091?t=OU18197922001819802700000175VIEZAGSPU18200886001820092800000070SPUVIE_19a72cf96295ba50f18298a4742e4a9a_14736&search_date=20122026&expected_price_uuid=01a293f6-069c-8030-2c55-34c79d029708&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NJTTc8jshHYd-y3icKw-hA&expected_price_source=share&expected_price_currency=eur&expected_price=165"
+   },
+   {
+    "dest": "SPU",
+    "month": "2027-10",
+    "origin": "VIE",
+    "flight": 161,
+    "depart": "2027-10-04",
+    "airline": "JU",
+    "hotel_est": 220,
+    "total_est": 381,
+    "url": "https://www.aviasales.com/search/VIE0410SPU11101?t=JU18226422001822660500000305VIEBEGSPU18232680001823285400000290SPUBEGVIE_f8cd9ee4567eef6673ab60a36f598398_14334&search_date=19122026&expected_price_uuid=01a28ffc-b42d-8030-623e-e69fe1ae5bbd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=83vX82jI_HHl0ZGHMSa-bQ&expected_price_source=share&expected_price_currency=eur&expected_price=161"
+   }
+  ],
+  "DBV": [
+   {
+    "dest": "DBV",
+    "month": "2026-12",
+    "origin": "BTS",
+    "flight": 476,
+    "depart": "2026-12-26",
+    "airline": "W6",
+    "hotel_est": 260,
+    "total_est": 736,
+    "url": "https://www.aviasales.com/search/BTS2612DBV02011?t=W617982756001798316100000675BTSBCNDBV17989233001799073300002500DBVBCNBTS_fb98f07b892e370ceb2f209d087088a2_42314&search_date=20122026&expected_price_uuid=01a29288-5711-8031-2528-06c130e79d97&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s1xW6pT64CFDpqaZUScLjA&expected_price_source=share&expected_price_currency=eur&expected_price=476"
    }
   ],
   "ZAD": [
@@ -6594,12 +6844,12 @@
     "dest": "TGD",
     "month": "2026-12",
     "origin": "BTS",
-    "flight": 225,
-    "depart": "2026-12-24",
+    "flight": 279,
+    "depart": "2026-12-26",
     "airline": "W6",
     "hotel_est": 140,
-    "total_est": 365,
-    "url": "https://www.aviasales.com/search/BTS2412TGD01011?t=W617981385001798296900002640BTSFCOTGD17988297001798901400001195TGDBCNBTS_5cb52e445c0ccccfaf109e3ab0d55e9b_19976&search_date=19122026&expected_price_uuid=01a28f17-7f7d-8031-662d-86b242593695&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7AwTca7y734zMoJTQei8vA&expected_price_source=share&expected_price_currency=eur&expected_price=225"
+    "total_est": 419,
+    "url": "https://www.aviasales.com/search/BTS2612TGD01011?t=W617982756001798504800003820BTSBCNTGD17988297001798901400001195TGDBCNBTS_79e8774b3cb53254144a8b5eea76e1f3_24792&search_date=19122026&expected_price_uuid=01a28f17-24c6-8030-64cf-b31f2b56cd39&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ohhwb4K7w4VjvAeJ0n58nQ&expected_price_source=share&expected_price_currency=eur&expected_price=279"
    },
    {
     "dest": "TGD",
@@ -6622,17 +6872,6 @@
     "hotel_est": 140,
     "total_est": 283,
     "url": "https://www.aviasales.com/search/VIE1102TGD18021?t=W918023805001802429400000815VIESTNLGWTGD18029454001803035400001500TGDSTNVIE_2ac3889c05c8d6d7d85ace6f3c268c91_12717&search_date=19122026&expected_price_uuid=01a28bcb-750e-8040-2739-12491f9d61c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DqWgW3PEtW-qntIl7EasKg&expected_price_source=share&expected_price_currency=eur&expected_price=143"
-   },
-   {
-    "dest": "TGD",
-    "month": "2027-03",
-    "origin": "VIE",
-    "flight": 168,
-    "depart": "2027-03-01",
-    "airline": "JU",
-    "hotel_est": 140,
-    "total_est": 308,
-    "url": "https://www.aviasales.com/search/VIE0103TGD04031?t=JU18039132001803926100000215VIEBEGTGD18041736001804191000000290TGDBEGVIE_5dfe5abcd524d3f5c2f8c2de81f1ca28_14943&search_date=18122026&expected_price_uuid=01a286f0-89c0-8030-27c4-7f2c286860b5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XwK2pwbgTEa8o7E-XTyj4w&expected_price_source=share&expected_price_currency=eur&expected_price=168"
    },
    {
     "dest": "TGD",
@@ -6684,12 +6923,12 @@
     "dest": "TIA",
     "month": "2026-12",
     "origin": "VIE",
-    "flight": 200,
-    "depart": "2026-12-25",
-    "airline": "JU",
+    "flight": 178,
+    "depart": "2026-12-29",
+    "airline": "FR",
     "hotel_est": 120,
-    "total_est": 320,
-    "url": "https://www.aviasales.com/search/VIE2512TIA29121?t=FR17982318001798251000000320VIEBEGTIA17985501001798556100000100TIAVIE_251a499dd405d14a1dd738283c7dd50e_17753&search_date=19122026&expected_price_uuid=01a28f8b-a887-8040-608e-602fde360669&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aMO5iKdYHjPMmFk9VPj_7A&expected_price_source=share&expected_price_currency=eur&expected_price=200"
+    "total_est": 298,
+    "url": "https://www.aviasales.com/search/VIE2912TIA30121?t=FR17985576001798563300000095VIETIA17986488001798654800000100TIAVIE_bc1c3d6b5cf3125a89910c2cdad7f7b5_15633&search_date=25122026&expected_price_uuid=01a2ac71-8da5-8040-a8d7-463cd13c2697&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G71WEM8WEQTgelRhQEZiJw&expected_price_source=share&expected_price_currency=eur&expected_price=178"
    },
    {
     "dest": "TIA",
@@ -6715,6 +6954,17 @@
    },
    {
     "dest": "TIA",
+    "month": "2027-03",
+    "origin": "VIE",
+    "flight": 115,
+    "depart": "2027-03-01",
+    "airline": "EC",
+    "hotel_est": 120,
+    "total_est": 235,
+    "url": "https://www.aviasales.com/search/VIE0103TIA04031?t=W418039147001803998700001400VIELINBGYTIA18041874001804258200001180TIAMXPLINVIE_41616216fb1dd2ec81749f828d3364b0_10128&search_date=25122026&expected_price_uuid=01a2abae-eca5-8030-aa8b-79149d9d5436&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Oj6CAEs1yiJ9xxI3BNYiMA&expected_price_source=share&expected_price_currency=eur&expected_price=115"
+   },
+   {
+    "dest": "TIA",
     "month": "2027-05",
     "origin": "BTS",
     "flight": 61,
@@ -6737,6 +6987,17 @@
    },
    {
     "dest": "TIA",
+    "month": "2027-08",
+    "origin": "VIE",
+    "flight": 142,
+    "depart": "2027-08-08",
+    "airline": "OU",
+    "hotel_est": 220,
+    "total_est": 362,
+    "url": "https://www.aviasales.com/search/VIE0808TIA15081?t=OU18177186001817738400000330VIEZAGTIA18183456001818407100001025TIAZAGVIE_6466b6decf57f1bd26f55beaf7b20110_12472&search_date=25122026&expected_price_uuid=01a2ac7e-c30f-8030-a048-38571634e76b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zax-D1kVBKsT9wQ7cKqcBQ&expected_price_source=share&expected_price_currency=eur&expected_price=142"
+   },
+   {
+    "dest": "TIA",
     "month": "2027-09",
     "origin": "VIE",
     "flight": 161,
@@ -6745,17 +7006,6 @@
     "hotel_est": 220,
     "total_est": 381,
     "url": "https://www.aviasales.com/search/VIE0109TIA04091?t=JU18198399001819845300000090VIETIA18200706001820088600000300TIABEGVIE_9f1da25dafe6db5d8379e9803e63dd2e_14285&search_date=19122026&expected_price_uuid=01a28de7-cade-8031-2631-d98e30df0332&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4Eky9ClytkTl5D570MeQJg&expected_price_source=share&expected_price_currency=eur&expected_price=161"
-   },
-   {
-    "dest": "TIA",
-    "month": "2027-10",
-    "origin": "VIE",
-    "flight": 194,
-    "depart": "2027-10-28",
-    "airline": "OS",
-    "hotel_est": 120,
-    "total_est": 314,
-    "url": "https://www.aviasales.com/search/VIE2810TIA31101?t=OS18247647001824770100000090VIETIA18249624001824968100000095TIAVIE_c1dde94508d9aa1570545b4029015a69_17158&search_date=18122026&expected_price_uuid=01a2891a-f734-8030-6859-8c43dce866ab&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MphY992YxJqWO_fMsXzLlg&expected_price_source=share&expected_price_currency=eur&expected_price=194"
    },
    {
     "dest": "TIA",
@@ -6785,23 +7035,23 @@
     "dest": "NAP",
     "month": "2027-01",
     "origin": "BTS",
-    "flight": 33,
+    "flight": 38,
     "depart": "2027-01-11",
     "airline": "FR",
     "hotel_est": 240,
-    "total_est": 273,
-    "url": "https://www.aviasales.com/search/BTS1101NAP14011?t=FR17996910001799697000000100BTSNAP17999598001799965800000100NAPBTS_eb11489eedc00db3fb99c0a0c4ea46af_2900&search_date=24122026&expected_price_uuid=01a2a711-85fc-8040-2092-f7f97a653e37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=siFC1SSR1quwG1JrdKepUA&expected_price_source=share&expected_price_currency=eur&expected_price=33"
+    "total_est": 278,
+    "url": "https://www.aviasales.com/search/BTS1101NAP14011?t=FR17996910001799697000000100BTSNAP17999598001799965800000100NAPBTS_eb11489eedc00db3fb99c0a0c4ea46af_3346&search_date=24122026&expected_price_uuid=01a2a967-5391-8031-2a88-f505d056fabf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=siFC1SSR1quwG1JrdKepUA&expected_price_source=share&expected_price_currency=eur&expected_price=38"
    },
    {
     "dest": "NAP",
     "month": "2027-02",
     "origin": "VIE",
-    "flight": 31,
+    "flight": 28,
     "depart": "2027-02-05",
     "airline": "FR",
     "hotel_est": 240,
-    "total_est": 271,
-    "url": "https://www.aviasales.com/search/VIE0502NAP13021?t=FR18018606001801866900000105VIENAP18025527001802558700000100NAPVIE_818349499e103a61d2bbb5214668fb06_2705&search_date=24122026&expected_price_uuid=01a2a726-0521-8040-2007-791f4cae5d45&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bolFOSXnkG5k2zrJZN7PTw&expected_price_source=share&expected_price_currency=eur&expected_price=31"
+    "total_est": 268,
+    "url": "https://www.aviasales.com/search/VIE0502NAP13021?t=FR18018606001801866900000105VIENAP18025527001802558700000100NAPVIE_818349499e103a61d2bbb5214668fb06_2461&search_date=25122026&expected_price_uuid=01a2ad30-91e5-8030-6c68-25f8b65ea61b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bolFOSXnkG5k2zrJZN7PTw&expected_price_source=share&expected_price_currency=eur&expected_price=28"
    },
    {
     "dest": "NAP",
@@ -6839,24 +7089,13 @@
    {
     "dest": "NAP",
     "month": "2027-08",
-    "origin": "BTS",
-    "flight": 85,
-    "depart": "2027-08-20",
-    "airline": "FR",
+    "origin": "VIE",
+    "flight": 162,
+    "depart": "2027-08-01",
+    "airline": "OS",
     "hotel_est": 400,
-    "total_est": 485,
-    "url": "https://www.aviasales.com/search/BTS2008NAP29081?t=W618187596001818765600000100BTSNAP18195534001819559700000105NAPBTS_e47c1b9c91239d2dc67a877acf7ff06c_7603&search_date=17122026&expected_price_uuid=01a28669-ebea-8031-2910-fe3306edf855&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VRg2dSbw85wq2QTA5NvmxA&expected_price_source=share&expected_price_currency=eur&expected_price=85"
-   },
-   {
-    "dest": "NAP",
-    "month": "2027-09",
-    "origin": "BTS",
-    "flight": 121,
-    "depart": "2027-09-03",
-    "airline": "FR",
-    "hotel_est": 400,
-    "total_est": 521,
-    "url": "https://www.aviasales.com/search/BTS0309NAP12091?t=FR18199692001819975200000100BTSNAP18207354001820741400000100NAPBTS_84bd69174ef5cdf24893049445ba96ee_10823&search_date=17122026&expected_price_uuid=01a28665-f8d7-8030-e1d1-761bc6a9acb0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xnBDAzmO2F3X-m2sW3ONkQ&expected_price_source=share&expected_price_currency=eur&expected_price=121"
+    "total_est": 562,
+    "url": "https://www.aviasales.com/search/VIE0108NAP04081?t=OS18171411001817146800000095VIENAP18174090001817415000000100NAPVIE_622163d588a7384e0038d9eebe73afeb_14347&search_date=18122026&expected_price_uuid=01a28a52-d7c8-8030-24a3-67bb2dc7c97e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-NX2mg7tFhLCE7rvHVGcAA&expected_price_source=share&expected_price_currency=eur&expected_price=162"
    },
    {
     "dest": "NAP",
@@ -6875,12 +7114,12 @@
     "dest": "PMO",
     "month": "2026-12",
     "origin": "BTS",
-    "flight": 81,
+    "flight": 94,
     "depart": "2026-12-31",
     "airline": "W6",
     "hotel_est": 200,
-    "total_est": 281,
-    "url": "https://www.aviasales.com/search/BTS3112PMO08011?t=W617987466001798754100000125BTSPMO17994444001799533800001490PMONAPBTS_4511819349c3864b6bd00572d080786d_7204&search_date=17122026&expected_price_uuid=01a285a1-5961-8031-2306-a0f34d6f63ec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2PwQkwtbWl3Q7LhmNgabsQ&expected_price_source=share&expected_price_currency=eur&expected_price=81"
+    "total_est": 294,
+    "url": "https://www.aviasales.com/search/BTS3112PMO05011?t=W617987466001798754100000125BTSPMO17991882001799195700000125PMOBTS_5b8e317c3f49fc14348deab72bedaf28_8419&search_date=20122026&expected_price_uuid=01a294e6-e16a-8030-ec2b-f89749fddfa4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C-QORxkbGIPS2nKq6vpZeg&expected_price_source=share&expected_price_currency=eur&expected_price=94"
    },
    {
     "dest": "PMO",
@@ -6892,39 +7131,6 @@
     "hotel_est": 200,
     "total_est": 224,
     "url": "https://www.aviasales.com/search/BTS1001PMO14011?t=W617996070001799614500000125BTSPMO17999658001799973300000125PMOBTS_4fe510f3c4ba0596be810986bc5f7917_2150&search_date=22122026&expected_price_uuid=01a29d27-d5dd-8030-e7ee-fb3fcfa887ff&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nq0B2VDdt_GQKwB8FLVrfw&expected_price_source=share&expected_price_currency=eur&expected_price=24"
-   },
-   {
-    "dest": "PMO",
-    "month": "2027-02",
-    "origin": "VIE",
-    "flight": 158,
-    "depart": "2027-02-01",
-    "airline": "U2",
-    "hotel_est": 200,
-    "total_est": 358,
-    "url": "https://www.aviasales.com/search/VIE0102PMO04021?t=AZ18014955001801524300000480VIELINPMO18017217001801752600000515PMOLINVIE_290b772362f6db2877c5296dcc4db5a6_14110&search_date=18122026&expected_price_uuid=01a28818-9cca-8030-26d4-1c44a6b30926&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jA1zJYCoSUK9ukvJiIwsjA&expected_price_source=share&expected_price_currency=eur&expected_price=158"
-   },
-   {
-    "dest": "PMO",
-    "month": "2027-03",
-    "origin": "VIE",
-    "flight": 144,
-    "depart": "2027-03-01",
-    "airline": "EC",
-    "hotel_est": 200,
-    "total_est": 344,
-    "url": "https://www.aviasales.com/search/VIE0103PMO04031?t=U218039147001803977400001045VIELINMXPPMO18041967001804258200001025PMOMXPLINVIE_8c12857b8eb6b73577e83d8609775ef4_12786&search_date=18122026&expected_price_uuid=01a28819-88c9-8031-24ad-686904d4485f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5NpanSnHZKNCfqICdM-J4A&expected_price_source=share&expected_price_currency=eur&expected_price=144"
-   },
-   {
-    "dest": "PMO",
-    "month": "2027-04",
-    "origin": "VIE",
-    "flight": 138,
-    "depart": "2027-04-01",
-    "airline": "FR",
-    "hotel_est": 200,
-    "total_est": 338,
-    "url": "https://www.aviasales.com/search/VIE0104PMO04041?t=FR18065607001806567900000120VIEPMO18068268001806834000000120PMOVIE_1155b963042add6d64b67135571ff9aa_12266&search_date=18122026&expected_price_uuid=01a28822-65b2-8030-afd5-f69d53738506&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ElDIbSxyRkZF_UO0sRUTww&expected_price_source=share&expected_price_currency=eur&expected_price=138"
    },
    {
     "dest": "PMO",
@@ -6941,45 +7147,23 @@
     "dest": "PMO",
     "month": "2027-06",
     "origin": "BTS",
-    "flight": 89,
+    "flight": 100,
     "depart": "2027-06-19",
     "airline": "FR",
     "hotel_est": 320,
-    "total_est": 409,
-    "url": "https://www.aviasales.com/search/BTS1906PMO27061?t=W618134016001813408800000120BTSPMO18141279001814135400000125PMOBTS_3a4643102fc7a12b55ce0e829c38995d_7872&search_date=24122026&expected_price_uuid=01a2a6c3-8a50-8031-6e5d-29636bceef14&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZFbEKD5bpBA2wFoIRpL7dw&expected_price_source=share&expected_price_currency=eur&expected_price=89"
-   },
-   {
-    "dest": "PMO",
-    "month": "2027-07",
-    "origin": "VIE",
-    "flight": 147,
-    "depart": "2027-07-01",
-    "airline": "FR",
-    "hotel_est": 320,
-    "total_est": 467,
-    "url": "https://www.aviasales.com/search/VIE0107PMO04071?t=FR18144231001814430300000120VIEPMO18146892001814696400000120PMOVIE_63b36fd3635474b372b693ce899e999d_13081&search_date=18122026&expected_price_uuid=01a287d9-8466-8030-a45b-7e8b24dfe277&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ElDIbSxyRkZF_UO0sRUTww&expected_price_source=share&expected_price_currency=eur&expected_price=147"
+    "total_est": 420,
+    "url": "https://www.aviasales.com/search/BTS1906PMO27061?t=W618134016001813408800000120BTSPMO18141279001814135400000125PMOBTS_3a4643102fc7a12b55ce0e829c38995d_8783&search_date=25122026&expected_price_uuid=01a2abec-f1f2-8030-a913-c221b19e722a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZFbEKD5bpBA2wFoIRpL7dw&expected_price_source=share&expected_price_currency=eur&expected_price=100"
    },
    {
     "dest": "PMO",
     "month": "2027-08",
     "origin": "VIE",
-    "flight": 169,
-    "depart": "2027-08-01",
+    "flight": 196,
+    "depart": "2027-08-06",
     "airline": "FR",
     "hotel_est": 320,
-    "total_est": 489,
-    "url": "https://www.aviasales.com/search/VIE0108PMO04081?t=FR18170997001817106900000120VIEPMO18173901001817410200000335PMOBEGVIE_e7c0dbdd3867379fb5a72073f1784b3f_15031&search_date=18122026&expected_price_uuid=01a2878f-9f69-8030-6e33-0d038d2cef89&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=muISl5SXWPv4FRhW54F-7w&expected_price_source=share&expected_price_currency=eur&expected_price=169"
-   },
-   {
-    "dest": "PMO",
-    "month": "2027-09",
-    "origin": "VIE",
-    "flight": 221,
-    "depart": "2027-09-01",
-    "airline": "FR",
-    "hotel_est": 320,
-    "total_est": 541,
-    "url": "https://www.aviasales.com/search/VIE0109PMO04091?t=A318197946001819801800000120VIEPMO18200829001820140800000965PMOATHVIE_e3031aec12bdd4976fd05b2887da2618_19671&search_date=18122026&expected_price_uuid=01a28846-60f7-8030-ed36-ed16b9649f83&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yTUssJK-qyPFbL1GyR2mqQ&expected_price_source=share&expected_price_currency=eur&expected_price=221"
+    "total_est": 516,
+    "url": "https://www.aviasales.com/search/VIE0608PMO22081?t=FR18175716001817578800000120VIEPMO18189144001818946800000540PMOVCEVIE_09bf99facfcd925419e6fdce7b946b86_17363&search_date=22122026&expected_price_uuid=01a29f60-ce9b-8030-2959-70bcccc15459&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bz5iOGObOT2wnJRhbZPUUg&expected_price_source=share&expected_price_currency=eur&expected_price=196"
    },
    {
     "dest": "PMO",
@@ -7009,12 +7193,12 @@
     "dest": "CTA",
     "month": "2026-12",
     "origin": "VIE",
-    "flight": 167,
+    "flight": 142,
     "depart": "2026-12-30",
-    "airline": "MW",
+    "airline": "FR",
     "hotel_est": 200,
-    "total_est": 367,
-    "url": "https://www.aviasales.com/search/VIE3012CTA01011?t=FR17986557001798663500000130VIECTA17988204001798828200000130CTAVIE_0cb3c4460b099a8c44473bfb9456cf8c_14979&search_date=17122026&expected_price_uuid=01a285e9-f4c0-8030-2c01-dcee8a714bd4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ac9nfBA6qlivwuxE__VqPg&expected_price_source=share&expected_price_currency=eur&expected_price=167"
+    "total_est": 342,
+    "url": "https://www.aviasales.com/search/VIE3012CTA01011?t=FR17986557001798663500000130VIECTA17988228001798842900000335CTASOFVIE_58c644f08f81e1fb9452a9a2e7fdbb5c_12660&search_date=20122026&expected_price_uuid=01a2954f-6a11-8031-216a-039223d049c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GlZQT2Zaoq3i8-Vt8b_gkQ&expected_price_source=share&expected_price_currency=eur&expected_price=142"
    }
   ],
   "BRI": [
@@ -7044,12 +7228,12 @@
     "dest": "BRI",
     "month": "2027-07",
     "origin": "VIE",
-    "flight": 146,
+    "flight": 148,
     "depart": "2027-07-08",
     "airline": "FR",
     "hotel_est": 320,
-    "total_est": 466,
-    "url": "https://www.aviasales.com/search/VIE0807BRI16071?t=FR18150288001815034500000095VIEBRI18157458001815751500000095BRIVIE_76ddac664d3973ff5a11858a47b9a3f7_12912&search_date=22122026&expected_price_uuid=01a29e7c-2e96-8031-2387-a4161a1ce907&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dui5Y38-LmC9f5Kfl4SbJg&expected_price_source=share&expected_price_currency=eur&expected_price=146"
+    "total_est": 468,
+    "url": "https://www.aviasales.com/search/VIE0807BRI16071?t=FR18150561001815061800000095VIEBRI18157458001815751500000095BRIVIE_1a61ea1cc7089d2ce4c2b8463a183c73_12990&search_date=25122026&expected_price_uuid=01a2acae-f522-8030-e201-61ee4543dc57&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6CCb5TMpj0iSH4UILAOMsQ&expected_price_source=share&expected_price_currency=eur&expected_price=148"
    }
   ],
   "MLA": [
@@ -7068,12 +7252,12 @@
     "dest": "MLA",
     "month": "2027-01",
     "origin": "BTS",
-    "flight": 33,
+    "flight": 35,
     "depart": "2027-01-10",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 253,
-    "url": "https://www.aviasales.com/search/BTS1001MLA15011?t=FR17995779001799586300000140BTSMLA18000318001800039900000135MLABTS_377c6f637abc0bc328ee979905ce949e_2897&search_date=20122026&expected_price_uuid=01a293a0-69f5-8031-21b9-d54b028a863f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XOs1Ozr94c9SrvqQihG4Rw&expected_price_source=share&expected_price_currency=eur&expected_price=32"
+    "total_est": 255,
+    "url": "https://www.aviasales.com/search/BTS1001MLA15011?t=FR17995779001799586300000140BTSMLA18000318001800039900000135MLABTS_377c6f637abc0bc328ee979905ce949e_3096&search_date=25122026&expected_price_uuid=01a2abcf-0feb-8030-a21f-85ebe97e2b97&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XOs1Ozr94c9SrvqQihG4Rw&expected_price_source=share&expected_price_currency=eur&expected_price=35"
    },
    {
     "dest": "MLA",
@@ -7088,6 +7272,17 @@
    },
    {
     "dest": "MLA",
+    "month": "2027-03",
+    "origin": "VIE",
+    "flight": 71,
+    "depart": "2027-03-01",
+    "airline": "FR",
+    "hotel_est": 220,
+    "total_est": 291,
+    "url": "https://www.aviasales.com/search/VIE0103MLA04031?t=FR18038811001803889500000140VIEMLA18041403001804148400000135MLAVIE_24c175a079143c09e55617cdcfe20efd_6227&search_date=25122026&expected_price_uuid=01a2ab8a-90ee-8030-6551-a93bb3b3f48d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dnrVIxKT1_P1v8nHexMFaw&expected_price_source=share&expected_price_currency=eur&expected_price=71"
+   },
+   {
+    "dest": "MLA",
     "month": "2027-04",
     "origin": "VIE",
     "flight": 95,
@@ -7095,18 +7290,18 @@
     "airline": "FR",
     "hotel_est": 220,
     "total_est": 315,
-    "url": "https://www.aviasales.com/search/VIE2204MLA06051?t=FR18084156001808423700000135VIEMLA18096348001809642900000135MLAVIE_39dbcd641a3d18510625c51c5171dbdd_8330&search_date=24122026&expected_price_uuid=01a2a849-0b9f-8030-a71e-e801af55b50f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tAhnxTG4K2dFlnaxCqni5w&expected_price_source=share&expected_price_currency=eur&expected_price=95"
+    "url": "https://www.aviasales.com/search/VIE2204MLA06051?t=FR18084156001808423700000135VIEMLA18096348001809642900000135MLAVIE_39dbcd641a3d18510625c51c5171dbdd_8330&search_date=24122026&expected_price_uuid=01a2a879-49a0-8030-efb1-cdfc42730f35&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tAhnxTG4K2dFlnaxCqni5w&expected_price_source=share&expected_price_currency=eur&expected_price=95"
    },
    {
     "dest": "MLA",
     "month": "2027-05",
     "origin": "VIE",
-    "flight": 107,
+    "flight": 106,
     "depart": "2027-05-31",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 327,
-    "url": "https://www.aviasales.com/search/VIE3105MLA11061?t=FR18117567001811764800000135VIEMLA18127194001812727500000135MLAVIE_4d7d767d804e8476edc8e9e09ae3858d_9435&search_date=24122026&expected_price_uuid=01a2a5e5-405c-8030-ef3c-65566fbd8607&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x9P7wJOBnNjAB6d0eoehWA&expected_price_source=share&expected_price_currency=eur&expected_price=107"
+    "total_est": 326,
+    "url": "https://www.aviasales.com/search/VIE3105MLA11061?t=FR18117567001811764800000135VIEMLA18127194001812727500000135MLAVIE_4d7d767d804e8476edc8e9e09ae3858d_9435&search_date=24122026&expected_price_uuid=01a2a5e5-405c-8030-ef3c-65566fbd8607&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x9P7wJOBnNjAB6d0eoehWA&expected_price_source=share&expected_price_currency=eur&expected_price=106"
    },
    {
     "dest": "MLA",
@@ -7160,12 +7355,12 @@
     "dest": "LIS",
     "month": "2027-01",
     "origin": "VIE",
-    "flight": 129,
-    "depart": "2027-01-15",
+    "flight": 118,
+    "depart": "2027-01-08",
     "airline": "FR",
     "hotel_est": 260,
-    "total_est": 389,
-    "url": "https://www.aviasales.com/search/VIE1501LIS18011?t=FR18000123001800022200000225VIELIS18002646001800297000000480LISBGYVIE_85783d8b4797c72fa1c0935df62a2118_11434&search_date=23122026&expected_price_uuid=01a2a4ee-fd5e-8030-ec93-146c32936007&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=765YpclbOy0KuSxHlEADmQ&expected_price_source=share&expected_price_currency=eur&expected_price=129"
+    "total_est": 378,
+    "url": "https://www.aviasales.com/search/VIE0801LIS14011?t=FR17994075001799417400000225VIELIS17999442001799960400000210LISVIE_3eb02f0d4a8b558133fa539b1049c546_10346&search_date=25122026&expected_price_uuid=01a2ac12-c99f-8030-a0f1-ba72266e4219&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sO3gTQ8eqKutTf0b3BHwmw&expected_price_source=share&expected_price_currency=eur&expected_price=118"
    },
    {
     "dest": "LIS",
@@ -7215,12 +7410,12 @@
     "dest": "LIS",
     "month": "2027-06",
     "origin": "VIE",
-    "flight": 229,
-    "depart": "2027-06-29",
-    "airline": "JU",
+    "flight": 234,
+    "depart": "2027-06-01",
+    "airline": "TP",
     "hotel_est": 400,
-    "total_est": 629,
-    "url": "https://www.aviasales.com/search/VIE2906LIS01071?t=JU18142614001814283000000420VIEBEGLIS18144828001814559000001210LISBEGVIE_6c4d17ca3dc9134f7e4c4c08a20f7678_20472&search_date=17122026&expected_price_uuid=01a2850b-1596-8030-2a7c-b3884346afef&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ouRVFqb3nI7XcwEerZf7Hg&expected_price_source=share&expected_price_currency=eur&expected_price=229"
+    "total_est": 634,
+    "url": "https://www.aviasales.com/search/VIE0106LIS04061?t=TP18118797001811889600000225VIELIS18120909001812121200000445LISMADVIE_dafb75269e8e3a17809520b5b85954cd_20748&search_date=18122026&expected_price_uuid=01a28adb-c893-8030-e503-6e0936aa16a7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gyX_c7VbuMwkI23_o7al8w&expected_price_source=share&expected_price_currency=eur&expected_price=234"
    },
    {
     "dest": "LIS",
@@ -7540,12 +7735,12 @@
     "dest": "HRG",
     "month": "2027-01",
     "origin": "BTS",
-    "flight": 89,
-    "depart": "2027-01-18",
+    "flight": 102,
+    "depart": "2027-01-11",
     "airline": "W6",
     "hotel_est": 240,
-    "total_est": 329,
-    "url": "https://www.aviasales.com/search/BTS1801HRG25011?t=W618002898001800307800000240BTSHRG18009147001800926700000260HRGBTS_91a7cbf11d5e3e35e1efb39aa79a2180_7890&search_date=20122026&expected_price_uuid=01a29444-281e-8040-a460-ed6555f78e4f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KcRAARvH0ei1KXPn1Co7EA&expected_price_source=share&expected_price_currency=eur&expected_price=89"
+    "total_est": 342,
+    "url": "https://www.aviasales.com/search/BTS1101HRG18011?t=W617996850001799703000000240BTSHRG18003099001800321900000260HRGBTS_177bd5d0aca095aceac46bfd4742ecba_8950&search_date=25122026&expected_price_uuid=01a2acef-f65c-8030-61af-cbfd1127963a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KcRAARvH0ei1KXPn1Co7EA&expected_price_source=share&expected_price_currency=eur&expected_price=102"
    },
    {
     "dest": "HRG",
@@ -7556,7 +7751,7 @@
     "airline": "W6",
     "hotel_est": 240,
     "total_est": 342,
-    "url": "https://www.aviasales.com/search/BTS0302HRG10021?t=W618016731001801691100000240BTSHRG18022980001802310000000260HRGBTS_8a721deed12181a3144afcc95c8d6152_8983&search_date=23122026&expected_price_uuid=01a2a2cd-a19b-8030-2cec-9e1777cac93c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VnUyGNPRwpBryc92GAd86A&expected_price_source=share&expected_price_currency=eur&expected_price=102"
+    "url": "https://www.aviasales.com/search/BTS0302HRG10021?t=W618016731001801691100000240BTSHRG18022980001802310000000260HRGBTS_8a721deed12181a3144afcc95c8d6152_8950&search_date=25122026&expected_price_uuid=01a2acc8-671f-8030-2373-4e8a43e6f6b8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VnUyGNPRwpBryc92GAd86A&expected_price_source=share&expected_price_currency=eur&expected_price=102"
    },
    {
     "dest": "HRG",
@@ -7607,24 +7802,24 @@
    {
     "dest": "SSH",
     "month": "2026-12",
-    "origin": "BTS",
-    "flight": 255,
-    "depart": "2026-12-24",
-    "airline": "W6",
+    "origin": "VIE",
+    "flight": 287,
+    "depart": "2026-12-29",
+    "airline": "TK",
     "hotel_est": 240,
-    "total_est": 495,
-    "url": "https://www.aviasales.com/search/BTS2412SSH07011?t=W417981385001798234800001545BTSFCOSSH17992926001799363400001240SSHSAWFCOBTS_6095112e28e1e4180796587439b88f2e_22619&search_date=19122026&expected_price_uuid=01a28ee8-21b9-8031-2777-7fe9aef83da5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QVgzwdn1y1DBFTDkhoH3Tg&expected_price_source=share&expected_price_currency=eur&expected_price=255"
+    "total_est": 527,
+    "url": "https://www.aviasales.com/search/VIE2912SSH04011?t=VF17985627001798589100000380VIESAWSSH17990394001799141700001765SSHSAWCPHVIE_6400e9327dcac2d078bc5eaadcb2df5e_25426&search_date=22122026&expected_price_uuid=01a29dc7-c241-8040-6a23-d20f5cd9cf8f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rW9l-kv4BZt2tXfMmDhxeQ&expected_price_source=share&expected_price_currency=eur&expected_price=287"
    },
    {
     "dest": "SSH",
     "month": "2027-01",
-    "origin": "VIE",
-    "flight": 136,
-    "depart": "2027-01-17",
-    "airline": "FR",
+    "origin": "BTS",
+    "flight": 132,
+    "depart": "2027-01-11",
+    "airline": "W6",
     "hotel_est": 240,
-    "total_est": 376,
-    "url": "https://www.aviasales.com/search/VIE1701SSH24011?t=W418001860001800267000001290VIESOFSSH18008283001800882600000965SSHVCETSFVIE_e6d3a551c329834c1cdcbf90be573f4c_12125&search_date=21122026&expected_price_uuid=01a29680-1366-8040-2e2b-c6d5e0dd1bbf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rCm1j9gThddxhReE_fn6fw&expected_price_source=share&expected_price_currency=eur&expected_price=136"
+    "total_est": 372,
+    "url": "https://www.aviasales.com/search/BTS1101SSH18011?t=W417996937001799751300000900BTSFCOSSH18003024001800397800001650SSHNAPBTS_0e72374440f4df1884a1d1adf2da89f8_11586&search_date=24122026&expected_price_uuid=01a2aa13-e456-8031-2003-d525fbc476aa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6wzIZORewiHxZss25x-Iwg&expected_price_source=share&expected_price_currency=eur&expected_price=132"
    },
    {
     "dest": "SSH",
@@ -7641,12 +7836,12 @@
     "dest": "SSH",
     "month": "2027-03",
     "origin": "VIE",
-    "flight": 108,
+    "flight": 113,
     "depart": "2027-03-01",
     "airline": "FR",
     "hotel_est": 240,
-    "total_est": 348,
-    "url": "https://www.aviasales.com/search/VIE0103SSH06031?t=W418038898001803935700000705VIEBGYMXPSSH18043698001804407600000690SSHMXPBGYVIE_e865dcb3a73f96b768d6b093feede6a4_9508&search_date=23122026&expected_price_uuid=01a2a182-b4b0-8031-6c3d-cc41ffe8d963&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LTo0tA7RROU48KbmYp_kzA&expected_price_source=share&expected_price_currency=eur&expected_price=108"
+    "total_est": 353,
+    "url": "https://www.aviasales.com/search/VIE0103SSH06031?t=W418038898001803935700000705VIEBGYMXPSSH18043698001804407600000690SSHMXPBGYVIE_e865dcb3a73f96b768d6b093feede6a4_9923&search_date=25122026&expected_price_uuid=01a2abcb-4504-8030-2996-db11bf6cb3d9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LTo0tA7RROU48KbmYp_kzA&expected_price_source=share&expected_price_currency=eur&expected_price=113"
    },
    {
     "dest": "SSH",
@@ -7663,12 +7858,12 @@
     "dest": "SSH",
     "month": "2027-05",
     "origin": "VIE",
-    "flight": 277,
-    "depart": "2027-05-03",
+    "flight": 228,
+    "depart": "2027-05-10",
     "airline": "VF",
     "hotel_est": 140,
-    "total_est": 417,
-    "url": "https://www.aviasales.com/search/VIE0305SSH16051?t=VF18093480001809397200000760VIESAWSSH18104637001810486500000440SSHSAWVIE_c9668a3c81e6554aa8028e35532d5f35_24438&search_date=23122026&expected_price_uuid=01a2a36c-5d15-8030-e5e3-539fdb68cb6c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sUPxmQBVCYMHXWEZCuQ0SQ&expected_price_source=share&expected_price_currency=eur&expected_price=277"
+    "total_est": 368,
+    "url": "https://www.aviasales.com/search/VIE1005SSH20051?t=U218099723001810002000000435VIESAWSSH18108549001810894800000725SSHMXPBGYVIE_2519ee5e2f4c20da435d437bec9c9608_19991&search_date=24122026&expected_price_uuid=01a2a979-dbdc-8030-e2b7-bc0e2059af53&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sMRLiKQ-ibpwfh1Y7JGtUg&expected_price_source=share&expected_price_currency=eur&expected_price=228"
    },
    {
     "dest": "SSH",
@@ -7686,24 +7881,24 @@
    {
     "dest": "AGA",
     "month": "2026-12",
-    "origin": "VIE",
-    "flight": 268,
-    "depart": "2026-12-31",
-    "airline": "FR",
+    "origin": "BTS",
+    "flight": 313,
+    "depart": "2026-12-25",
+    "airline": "W6",
     "hotel_est": 260,
-    "total_est": 528,
-    "url": "https://www.aviasales.com/search/VIE3112AGA02011?t=FR17986971001798709100000260VIEAGA17989104001798929300000255AGAVIE_ed6dfeae792686b7b24c15b6be2ac5a7_24012&search_date=17122026&expected_price_uuid=01a28525-2c3f-8031-683c-46b218eed3be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tShJ9zGmlTD25EZtk49kMw&expected_price_source=share&expected_price_currency=eur&expected_price=268"
+    "total_est": 573,
+    "url": "https://www.aviasales.com/search/BTS2512AGA28121?t=W617982249001798283100001030BTSFCOGDNAGA17984676001798546800001260AGADUBBTS_50b7a121944c3851374c55d58c6bfcb3_27873&search_date=20122026&expected_price_uuid=01a293a5-6fc1-8031-2732-c61850aa5529&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2mLBcwBb65okfTEQ7kjwUQ&expected_price_source=share&expected_price_currency=eur&expected_price=313"
    },
    {
     "dest": "AGA",
     "month": "2027-01",
     "origin": "BTS",
-    "flight": 52,
+    "flight": 57,
     "depart": "2027-01-10",
     "airline": "FR",
     "hotel_est": 260,
-    "total_est": 312,
-    "url": "https://www.aviasales.com/search/BTS1001AGA17011?t=FR17995968001799609400000270BTSAGA18002157001800234900000260AGABTS_58190004407360fb4c80ce4040f6aefa_4628&search_date=23122026&expected_price_uuid=01a2a3e2-3ccc-8030-2b1d-04e99e9ecce8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OQ-AFH3WF1KTMlXK8DccPw&expected_price_source=share&expected_price_currency=eur&expected_price=52"
+    "total_est": 317,
+    "url": "https://www.aviasales.com/search/BTS1001AGA19011?t=FR17995968001799609400000270BTSAGA18003558001800375300000265AGABTS_8361dd24d8a7fab59be9e6df8d165fa8_5104&search_date=20122026&expected_price_uuid=01a294cd-7eaa-8030-e399-762135f6d45b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XPkiSTH8AJqevTgih9JXgQ&expected_price_source=share&expected_price_currency=eur&expected_price=57"
    },
    {
     "dest": "AGA",
@@ -7880,12 +8075,12 @@
     "dest": "ACE",
     "month": "2027-02",
     "origin": "BTS",
-    "flight": 118,
+    "flight": 117,
     "depart": "2027-02-20",
     "airline": "RR",
     "hotel_est": 340,
-    "total_est": 458,
-    "url": "https://www.aviasales.com/search/BTS2002ACE25021?t=FR18031392001803199800001070BTSMXPACE18035766001803674100001565ACESTNBTS_66c852d672f0f3e6f406cd618db1f46e_10469&search_date=24122026&expected_price_uuid=01a2a70c-b7d1-8030-2bdb-a4fadd9ae24e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V-5Vzg3gjma-TjdauX50EQ&expected_price_source=share&expected_price_currency=eur&expected_price=118"
+    "total_est": 457,
+    "url": "https://www.aviasales.com/search/BTS2002ACE25021?t=FR18031062001803199800001620BTSMXPACE18035766001803674100001565ACESTNBTS_6965221709d2f42a491c819c5ac5e8e1_10270&search_date=25122026&expected_price_uuid=01a2ac34-ea1d-8031-6149-af2480b7ad80&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=relsN4uzbx8vFkEUvdnnfg&expected_price_source=share&expected_price_currency=eur&expected_price=117"
    }
   ],
   "SUF": [
@@ -7923,19 +8118,6 @@
     "url": "https://www.aviasales.com/search/BTS0907SUF16071?t=FR18151743001815181200000115BTSSUF18157611001815779400000305SUFFCOBTS_4975ac2dd9a80c6c384fbf9a1f0b8977_13362&search_date=21122026&expected_price_uuid=01a2989e-e78e-8031-2fad-67a78fcf003f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=As7zmrpMOM8a75OVpDpmBQ&expected_price_source=share&expected_price_currency=eur&expected_price=150"
    }
   ],
-  "AHO": [
-   {
-    "dest": "AHO",
-    "month": "2027-07",
-    "origin": "VIE",
-    "flight": 259,
-    "depart": "2027-07-12",
-    "airline": "RR",
-    "hotel_est": 340,
-    "total_est": 599,
-    "url": "https://www.aviasales.com/search/VIE1207AHO19071?t=FR18153723001815404100000530VIEFCOAHO18159828001816032900000835AHOBCNBGYVIE_436aab596c3b6667424fe6ee7770a6d7_23135&search_date=17122026&expected_price_uuid=01a28589-62a9-8031-6b1c-84eb24271392&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZWQ8lrBPfa0MTGOGVDzitg&expected_price_source=share&expected_price_currency=eur&expected_price=259"
-   }
-  ],
   "RMF": [
    {
     "dest": "RMF",
@@ -7947,6 +8129,17 @@
     "hotel_est": 240,
     "total_est": 368,
     "url": "https://www.aviasales.com/search/VIE1702RMF27021?t=W418028512001802895900000685VIEMXPRMF18037656001803801600000660RMFFCOVIE_8971f82e7a6e45f5d654c370f4892543_11338&search_date=22122026&expected_price_uuid=01a29cbc-5493-8030-e96d-460fc2563101&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2KUiolSNYYmxTJZn19V36A&expected_price_source=share&expected_price_currency=eur&expected_price=128"
+   },
+   {
+    "dest": "RMF",
+    "month": "2027-05",
+    "origin": "VIE",
+    "flight": 297,
+    "depart": "2027-05-14",
+    "airline": "MW",
+    "hotel_est": 140,
+    "total_est": 437,
+    "url": "https://www.aviasales.com/search/VIE1405RMF28051?t=W418103215001810415100001500VIEBGYMXPRMF18115050001811543700000705RMFFCOVIE_f4f96d9dd6865577d65b22836cb574e4_26122&search_date=24122026&expected_price_uuid=01a2a8a9-a914-8031-2c16-37227b57ba0a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iEHw95ISxipU58-zCy1dOQ&expected_price_source=share&expected_price_currency=eur&expected_price=297"
    }
   ],
   "OPO": [
@@ -7987,12 +8180,12 @@
     "dest": "OPO",
     "month": "2027-06",
     "origin": "VIE",
-    "flight": 164,
+    "flight": 163,
     "depart": "2027-06-24",
     "airline": "OS",
     "hotel_est": 320,
-    "total_est": 484,
-    "url": "https://www.aviasales.com/search/VIE2406OPO01071?t=OS18138204001813828800000200VIEOPO18144366001814451600000190OPOVIE_b8a94f7763e00044ee4bd071e20ef3a6_14476&search_date=24122026&expected_price_uuid=01a2a70a-1b13-8030-2c37-0212670fb5ee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W_0aGvCToTfv9hpUah5Dcg&expected_price_source=share&expected_price_currency=eur&expected_price=164"
+    "total_est": 483,
+    "url": "https://www.aviasales.com/search/VIE2406OPO01071?t=OS18138204001813828800000200VIEOPO18144366001814451600000190OPOVIE_b8a94f7763e00044ee4bd071e20ef3a6_14476&search_date=24122026&expected_price_uuid=01a2a70a-1b13-8030-2c37-0212670fb5ee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W_0aGvCToTfv9hpUah5Dcg&expected_price_source=share&expected_price_currency=eur&expected_price=163"
    },
    {
     "dest": "OPO",
@@ -8017,17 +8210,30 @@
     "hotel_est": 180,
     "total_est": 259,
     "url": "https://www.aviasales.com/search/BTS2405TPS31051?t=FR18111963001811203800000125BTSTPS18117924001811799600000120TPSBTS_2a0de21f66c2f8b88f8be9daf0462fe5_6973&search_date=21122026&expected_price_uuid=01a29807-ccc1-8031-2040-cf76f7014090&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SaBEYWxRnnjpfmfpoY38Tw&expected_price_source=share&expected_price_currency=eur&expected_price=79"
+   }
+  ],
+  "RMI": [
+   {
+    "dest": "RMI",
+    "month": "2026-12",
+    "origin": "BTS",
+    "flight": 282,
+    "depart": "2026-12-28",
+    "airline": "RR",
+    "hotel_est": 180,
+    "total_est": 462,
+    "url": "https://www.aviasales.com/search/BTS2812RMI31121?t=FR17984586001798489200000510BTSTIARMI17987046001798848300002395RMITIAWMIBTS_1406a00f860f0ac02c507d91b5aa693f_24806&search_date=24122026&expected_price_uuid=01a2a891-0639-8030-af04-297301f59625&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XtkYL0Qr4P-ZMFABenYqtA&expected_price_source=share&expected_price_currency=eur&expected_price=282"
    },
    {
-    "dest": "TPS",
-    "month": "2027-08",
-    "origin": "BTS",
-    "flight": 230,
-    "depart": "2027-08-04",
-    "airline": "W6",
-    "hotel_est": 320,
-    "total_est": 550,
-    "url": "https://www.aviasales.com/search/BTS0408TPS11081?t=W618174057001817457000000855BTSFCOTPS18179739001818084000001835TPSBGYCRLBTS_68e15d1a69d7c7872c0a14f8525ecc21_20597&search_date=17122026&expected_price_uuid=01a285fd-6e68-8031-26a7-c8e4c7af557c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3sEVYFnpe1mOwHyQruMpiQ&expected_price_source=share&expected_price_currency=eur&expected_price=230"
+    "dest": "RMI",
+    "month": "2027-07",
+    "origin": "VIE",
+    "flight": 302,
+    "depart": "2027-07-24",
+    "airline": "AL",
+    "hotel_est": 300,
+    "total_est": 602,
+    "url": "https://www.aviasales.com/search/VIE2407RMI01081?t=W418164166001816470300000895VIEMXPBUDRMI18171207001817125200000075RMIVIE_e0931826969956dd957020260e07c009_26488&search_date=24122026&expected_price_uuid=01a2a90b-ee18-8031-2612-e815a3025d59&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1swjFM3GwiFUguUrwHCehg&expected_price_source=share&expected_price_currency=eur&expected_price=302"
    }
   ],
   "GOA": [
@@ -8048,23 +8254,23 @@
     "dest": "VCE",
     "month": "2026-12",
     "origin": "VIE",
-    "flight": 92,
+    "flight": 97,
     "depart": "2026-12-26",
-    "airline": "FR",
+    "airline": "EN",
     "hotel_est": 220,
-    "total_est": 312,
-    "url": "https://www.aviasales.com/search/VIE2612VCE27121?t=FR17982678001798272300000075VIETSF17984079001798412400000075TSFVIE_d098db5193f7caa6f52199b08ef945a8_8155&search_date=18122026&expected_price_uuid=01a28939-c1af-8030-6529-476edfbfb8ad&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W5a3NkV3ZRj8BWBbbi_HyQ&expected_price_source=share&expected_price_currency=eur&expected_price=92"
+    "total_est": 317,
+    "url": "https://www.aviasales.com/search/VIE2612VCE27121?t=OS17983194001798323300000065VIEVCE17983539001798358100000070VCEVIE_87e7e670e9edbb5109990fac732d00d5_8523&search_date=24122026&expected_price_uuid=01a2aa2a-be4a-8040-62dc-674242bf1874&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mI5OeihbTzUJQlL2XLyorg&expected_price_source=share&expected_price_currency=eur&expected_price=97"
    },
    {
     "dest": "VCE",
     "month": "2027-01",
     "origin": "VIE",
-    "flight": 32,
-    "depart": "2027-01-18",
+    "flight": 30,
+    "depart": "2027-01-22",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 252,
-    "url": "https://www.aviasales.com/search/VIE1801VCE21011?t=FR18002673001800271800000075VIETSF18005310001800535500000075TSFVIE_af5bebba9366089596b03a099fdb4704_2790&search_date=24122026&expected_price_uuid=01a2a6c5-c24d-8030-abd3-57ca470c1bd1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GUAjTaTOllNs_zsxHAvZVA&expected_price_source=share&expected_price_currency=eur&expected_price=32"
+    "total_est": 250,
+    "url": "https://www.aviasales.com/search/VIE2201VCE02021?t=FR18006003001800604800000075VIETSF18015699001801574400000075TSFVIE_958f5d32ccda19173b4a05fab5b04504_2593&search_date=25122026&expected_price_uuid=01a2acc9-758b-8030-eadc-db33a3e35fd5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mWJGspEukqpcATgIMtilcQ&expected_price_source=share&expected_price_currency=eur&expected_price=30"
    },
    {
     "dest": "VCE",
@@ -8081,12 +8287,12 @@
     "dest": "VCE",
     "month": "2027-03",
     "origin": "VIE",
-    "flight": 46,
+    "flight": 44,
     "depart": "2027-03-04",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 266,
-    "url": "https://www.aviasales.com/search/VIE0403VCE07031?t=FR18041661001804170600000075VIETSF18044559001804460400000075TSFVIE_6e6eac909a28ddf8df4f8fde486e91c1_4063&search_date=22122026&expected_price_uuid=01a29d06-0313-8030-6fa9-2eaf5f64d04a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y1FQHawubEan5u8KhrSnFA&expected_price_source=share&expected_price_currency=eur&expected_price=46"
+    "total_est": 264,
+    "url": "https://www.aviasales.com/search/VIE0403VCE07031?t=FR18041661001804170600000075VIETSF18044559001804460400000075TSFVIE_6e6eac909a28ddf8df4f8fde486e91c1_3852&search_date=25122026&expected_price_uuid=01a2ad1d-d439-8030-a94c-8b0184363b2c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y1FQHawubEan5u8KhrSnFA&expected_price_source=share&expected_price_currency=eur&expected_price=44"
    },
    {
     "dest": "VCE",
@@ -8114,26 +8320,26 @@
     "dest": "VCE",
     "month": "2027-10",
     "origin": "VIE",
-    "flight": 83,
-    "depart": "2027-10-17",
+    "flight": 90,
+    "depart": "2027-10-11",
     "airline": "FR",
     "hotel_est": 220,
-    "total_est": 303,
-    "url": "https://www.aviasales.com/search/VIE1710VCE20101?t=FR18237747001823779200000075VIEVCE18240177001824022200000075VCEVIE_08328abd74920d81c90cea748be08a6b_7454&search_date=17122026&expected_price_uuid=01a28441-1733-8031-2011-1a9667fcb4c3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qjQSNIlaaYmScvxR1MKgnQ&expected_price_source=share&expected_price_currency=eur&expected_price=83"
+    "total_est": 310,
+    "url": "https://www.aviasales.com/search/VIE1110VCE14101?t=FR18232584001823262900000075VIEVCE18235227001823527200000075VCEVIE_da70e8d19d810c1db14b06183e85e79c_8013&search_date=20122026&expected_price_uuid=01a292da-09e7-8030-6743-004b9db8153c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zm5RE-ruorCRvPbAvzjRQQ&expected_price_source=share&expected_price_currency=eur&expected_price=90"
    }
   ]
  },
  "coverage": {
-  "destinations_with_fares": 28,
+  "destinations_with_fares": 29,
   "destinations": 65,
-  "fraction": 0.4308,
-  "priced_responses": 143,
-  "empty_responses": 5986,
-  "rate_limited": 472,
+  "fraction": 0.4462,
+  "priced_responses": 151,
+  "empty_responses": 6017,
+  "rate_limited": 432,
   "http_error": 0,
   "network": 0,
-  "gave_up": 111,
+  "gave_up": 72,
   "partial": true
  },
- "note": "Partial scan: 28/65 destinations had a cached fare (43%). 5986 responses were empty (no cached price for those dates). 472 rate-limit responses were retried. 0 HTTP errors, 0 network errors, 111 calls gave up after retries. The board only includes destinations that returned a price."
+ "note": "Partial scan: 29/65 destinations had a cached fare (45%). 6017 responses were empty (no cached price for those dates). 432 rate-limit responses were retried. 0 HTTP errors, 0 network errors, 72 calls gave up after retries. The board only includes destinations that returned a price."
 }
